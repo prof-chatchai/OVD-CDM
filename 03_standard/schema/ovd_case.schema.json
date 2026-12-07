@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/prof-chatchai/OVD-CDM/schema/0.1.0/ovd_case.schema.json",
+  "title": "OVD-CDM Case v0.1.0 — Open Vertigo Dataset Common Data Model",
+  "description": "One de-identified dizziness/vertigo encounter. TiTrATE-native: timing and triggers are primary axes; symptom 'type' is a secondary descriptor. null = not recorded; 'not_done' = test not performed.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "case_id", "provenance", "demographics", "timing", "triggers", "associated"],
+  "$defs": {
+    "tri": {"type": ["boolean", "null"], "description": "true / false / null (not recorded)"},
+    "positional": {"enum": ["negative", "positive_typical", "positive_atypical", "not_done", null]},
+    "label": {"enum": ["BPPV", "VESTIBULAR_NEURITIS", "MENIERE", "VESTIBULAR_MIGRAINE", "POSTERIOR_STROKE_TIA", "CENTRAL_OTHER", "ORTHOSTATIC_CARDIO", "FUNCTIONAL_PPPD", null]}
+  },
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "case_id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{4,64}$", "description": "Pseudonymous; never an HN/CID"},
+    "provenance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source", "synthetic", "consent_basis", "deidentified"],
+      "properties": {
+        "source": {"enum": ["ed", "ent_opd", "neuro_opd", "primary_care", "patient_app", "synthetic"]},
+        "site_code": {"type": ["string", "null"], "maxLength": 32},
+        "recorder_role": {"enum": ["ed_physician", "ent", "neurologist", "family_doctor", "nurse", "patient_self", "generator", null]},
+        "synthetic": {"type": "boolean"},
+        "consent_basis": {"enum": ["ec_waiver", "informed_consent", "anonymous_selfcheck", "not_applicable_synthetic"]},
+        "deidentified": {"type": "boolean"},
+        "generator_seed": {"type": ["integer", "null"]}
+      }
+    },
+    "demographics": {
+      "type": "object", "additionalProperties": false, "required": ["age_years", "sex"],
+      "properties": {
+        "age_years": {"type": "integer", "minimum": 18, "maximum": 90, "description": "Adults only (TiTrATE/GRACE-3 scope); ages >90 capped at 90"},
+        "sex": {"enum": ["female", "male", "other", "unknown"]}
+      }
+    },
+    "history": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "hypertension": {"$ref": "#/$defs/tri"}, "diabetes": {"$ref": "#/$defs/tri"},
+        "dyslipidemia": {"$ref": "#/$defs/tri"}, "atrial_fibrillation": {"$ref": "#/$defs/tri"},
+        "prior_stroke_tia": {"$ref": "#/$defs/tri"}, "smoking": {"$ref": "#/$defs/tri"},
+        "migraine_history": {"$ref": "#/$defs/tri"}, "prior_similar_episodes": {"$ref": "#/$defs/tri"},
+        "recent_viral_illness": {"$ref": "#/$defs/tri"}, "new_medication_or_toxin": {"$ref": "#/$defs/tri"},
+        "head_trauma_recent": {"$ref": "#/$defs/tri"}
+      }
+    },
+    "timing": {
+      "type": "object", "additionalProperties": false, "required": ["pattern"],
+      "properties": {
+        "onset": {"enum": ["sudden", "gradual", "unknown", null]},
+        "pattern": {"enum": ["episodic", "continuous", "unknown"]},
+        "episode_duration": {"enum": ["lt_1min", "1min_to_1h", "1h_to_24h", "gt_24h", "unknown", null]},
+        "symptom_days": {"type": ["number", "null"], "minimum": 0, "maximum": 3650},
+        "episodes_count": {"type": ["integer", "null"], "minimum": 0}
+      }
+    },
+    "triggers": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "positional_lying_rolling": {"$ref": "#/$defs/tri"}, "standing_up": {"$ref": "#/$defs/tri"},
+        "head_movement": {"$ref": "#/$defs/tri"}, "post_exposure": {"$ref": "#/$defs/tri"},
+        "loud_sound_or_pressure": {"$ref": "#/$defs/tri"}, "spontaneous": {"$ref": "#/$defs/tri"}
+      }
+    },
+    "descriptors": {
+      "type": "object", "additionalProperties": false,
+      "description": "Secondary only — not used by the TiTrATE syndrome rule",
+      "properties": {
+        "spinning": {"$ref": "#/$defs/tri"}, "lightheaded_presyncope": {"$ref": "#/$defs/tri"},
+        "unsteadiness": {"$ref": "#/$defs/tri"}, "nonspecific": {"$ref": "#/$defs/tri"}
+      }
+    },
+    "associated": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "nausea_vomiting": {"$ref": "#/$defs/tri"}, "hearing_loss": {"$ref": "#/$defs/tri"},
+        "tinnitus": {"$ref": "#/$defs/tri"}, "aural_fullness": {"$ref": "#/$defs/tri"},
+        "headache": {"$ref": "#/$defs/tri"}, "photophobia_phonophobia": {"$ref": "#/$defs/tri"},
+        "severe_sudden_headache": {"$ref": "#/$defs/tri"}, "neck_pain": {"$ref": "#/$defs/tri"},
+        "diplopia": {"$ref": "#/$defs/tri"}, "dysarthria": {"$ref": "#/$defs/tri"},
+        "dysphagia": {"$ref": "#/$defs/tri"}, "limb_weakness_numbness": {"$ref": "#/$defs/tri"},
+        "facial_weakness": {"$ref": "#/$defs/tri"}, "ataxia_limb": {"$ref": "#/$defs/tri"},
+        "syncope": {"$ref": "#/$defs/tri"}, "chest_pain_palpitations": {"$ref": "#/$defs/tri"},
+        "anxiety_avoidance": {"$ref": "#/$defs/tri"}
+      }
+    },
+    "vitals": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "sbp": {"type": ["number", "null"], "minimum": 40, "maximum": 300},
+        "dbp": {"type": ["number", "null"], "minimum": 20, "maximum": 200},
+        "hr": {"type": ["number", "null"], "minimum": 20, "maximum": 250},
+        "spo2": {"type": ["number", "null"], "minimum": 50, "maximum": 100},
+        "temp_c": {"type": ["number", "null"], "minimum": 30, "maximum": 43},
+        "orthostatic_sbp_drop": {"type": ["number", "null"], "minimum": -60, "maximum": 120}
+      }
+    },
+    "bedside_exam": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "spontaneous_nystagmus": {"enum": ["absent", "unidirectional_horizontal", "direction_changing", "vertical_or_torsional", "not_done", null]},
+        "head_impulse": {"enum": ["abnormal_unilateral", "normal", "not_done", null], "description": "abnormal = corrective saccade (peripheral sign); normal in AVS with nystagmus = central sign"},
+        "skew": {"enum": ["absent", "present", "not_done", null]},
+        "finger_rub_new_loss": {"enum": ["no", "yes", "not_done", null]},
+        "gait_grade": {"type": ["integer", "null"], "minimum": 0, "maximum": 3, "description": "0 normal, 1 mild, 2 moderate, 3 cannot walk/stand unaided"},
+        "dix_hallpike": {"$ref": "#/$defs/positional"},
+        "supine_roll": {"$ref": "#/$defs/positional"},
+        "focal_neuro_deficit": {"$ref": "#/$defs/tri"},
+        "romberg": {"enum": ["normal", "abnormal", "not_done", null]}
+      }
+    },
+    "ancillary_tests": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "vhit_gain_affected": {"type": ["number", "null"], "minimum": 0, "maximum": 2},
+        "caloric_canal_paresis_pct": {"type": ["number", "null"], "minimum": 0, "maximum": 100},
+        "audiometry_low_freq_snhl": {"$ref": "#/$defs/tri"},
+        "vemp_abnormal": {"$ref": "#/$defs/tri"},
+        "ecg_abnormal": {"$ref": "#/$defs/tri"},
+        "glucose_mg_dl": {"type": ["number", "null"], "minimum": 10, "maximum": 1500}
+      }
+    },
+    "imaging": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "ct_head": {"enum": ["not_done", "normal", "abnormal", null]},
+        "mri_dwi": {"enum": ["not_done", "negative", "positive_posterior", "positive_other", null]},
+        "cta_mra": {"enum": ["not_done", "normal", "abnormal", null]}
+      }
+    },
+    "proms": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "dhi_total": {"type": ["integer", "null"], "minimum": 0, "maximum": 100},
+        "dhi_physical": {"type": ["integer", "null"], "minimum": 0, "maximum": 28},
+        "dhi_emotional": {"type": ["integer", "null"], "minimum": 0, "maximum": 36},
+        "dhi_functional": {"type": ["integer", "null"], "minimum": 0, "maximum": 36}
+      }
+    },
+    "outcome": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "final_diagnosis": {"$ref": "#/$defs/label"},
+        "icd10": {"type": ["string", "null"], "pattern": "^[A-Z][0-9]{2}(\\.[0-9A-Z]{1,4})?$"},
+        "confirmation": {"enum": ["clinical", "imaging", "follow_up", "consensus", "synthetic_ground_truth", null]},
+        "adjudicated_by": {"enum": ["ent", "neurologist", "ed", "consensus_panel", "generator", null]},
+        "follow_up_days": {"type": ["integer", "null"], "minimum": 0},
+        "stroke_within_30d": {"$ref": "#/$defs/tri"}
+      }
+    }
+  }
+}

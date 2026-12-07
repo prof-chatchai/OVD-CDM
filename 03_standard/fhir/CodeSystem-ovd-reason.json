@@ -1,0 +1,79 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "ovd-reason",
+ "url": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+ "version": "0.1.0",
+ "name": "OVDReasonCodes",
+ "status": "draft",
+ "content": "complete",
+ "caseSensitive": true,
+ "description": "Triage-TiTrATE reason codes (red flags and ML escalation).",
+ "count": 13,
+ "concept": [
+  {
+   "code": "RF_FOCAL_NEURO",
+   "display": "Focal neurological symptom or sign (diplopia, dysarthria, dysphagia, limb/facial weakness, limb ataxia)",
+   "definition": "Focal neurological symptom or sign (diplopia, dysarthria, dysphagia, limb/facial weakness, limb ataxia)"
+  },
+  {
+   "code": "RF_SEVERE_HEADACHE",
+   "display": "Sudden severe headache",
+   "definition": "Sudden severe headache"
+  },
+  {
+   "code": "RF_CARDIO",
+   "display": "Syncope, chest pain/palpitations or abnormal ECG",
+   "definition": "Syncope, chest pain/palpitations or abnormal ECG"
+  },
+  {
+   "code": "RF_VITALS",
+   "display": "Unstable vital signs",
+   "definition": "Unstable vital signs"
+  },
+  {
+   "code": "RF_GAIT_SEVERE",
+   "display": "Cannot walk or stand unaided (gait grade 3)",
+   "definition": "Cannot walk or stand unaided (gait grade 3)"
+  },
+  {
+   "code": "RF_HINTS_CENTRAL",
+   "display": "Central HINTS-plus pattern (normal head impulse, direction-changing/vertical nystagmus, skew, or new hearing loss)",
+   "definition": "Central HINTS-plus pattern (normal head impulse, direction-changing/vertical nystagmus, skew, or new hearing loss)"
+  },
+  {
+   "code": "RF_ATYPICAL_POSITIONAL",
+   "display": "Atypical positional nystagmus — central positional vertigo must be excluded",
+   "definition": "Atypical positional nystagmus — central positional vertigo must be excluded"
+  },
+  {
+   "code": "RF_TIA_CONCERN",
+   "display": "Spontaneous episodic vertigo with vascular risk — possible posterior-circulation TIA",
+   "definition": "Spontaneous episodic vertigo with vascular risk — possible posterior-circulation TIA"
+  },
+  {
+   "code": "RF_DISSECTION_CONCERN",
+   "display": "Acute vertigo after head/neck trauma with neck pain — vertebral dissection concern",
+   "definition": "Acute vertigo after head/neck trauma with neck pain — vertebral dissection concern"
+  },
+  {
+   "code": "RF_AVS_HOME",
+   "display": "Continuous acute vertigo cannot be safely assessed at home",
+   "definition": "Continuous acute vertigo cannot be safely assessed at home"
+  },
+  {
+   "code": "RF_AVS_INCOMPLETE_EXAM",
+   "display": "Acute vestibular syndrome without a complete targeted exam — central cause not excluded",
+   "definition": "Acute vestibular syndrome without a complete targeted exam — central cause not excluded"
+  },
+  {
+   "code": "RF_AVS_NO_NYSTAGMUS_GAIT",
+   "display": "Acute vertigo without nystagmus and moderate-severe gait instability",
+   "definition": "Acute vertigo without nystagmus and moderate-severe gait instability"
+  },
+  {
+   "code": "ML_CENTRAL_NOT_EXCLUDED",
+   "display": "Model cannot exclude a dangerous central cause at the certified false-negative bound",
+   "definition": "Model cannot exclude a dangerous central cause at the certified false-negative bound"
+  }
+ ]
+}

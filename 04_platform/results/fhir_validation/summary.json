@@ -1,0 +1,57 @@
+{
+ "validator": "FHIR Validation tool Version 7.0.8 (Git# f4943db72968). Built 2026-11-26T20:33:11.263Z (11 days old)",
+ "files": {
+  "bundle_hybrid_stroke.json": {
+   "counts": {
+    "warning": 3,
+    "information": 46
+   },
+   "errors": [],
+   "warnings": [
+    [
+     "Best Practice Recommendation: In general, all observations should have a performer",
+     1
+    ],
+    [
+     "Best Practice Recommendation: In general, all observations should have an effective[x] ()",
+     1
+    ],
+    [
+     "A definition for the code system 'https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd' could not be found, so this coding was not checked. The CodeableConce",
+     1
+    ]
+   ]
+  },
+  "bundle_rules_only_bppv.json": {
+   "counts": {
+    "warning": 2,
+    "information": 47
+   },
+   "errors": [],
+   "warnings": [
+    [
+     "Best Practice Recommendation: In general, all observations should have a performer",
+     1
+    ],
+    [
+     "Best Practice Recommendation: In general, all observations should have an effective[x] ()",
+     1
+    ]
+   ]
+  },
+  "plandefinition_triage_titrate.json": {
+   "counts": {
+    "information": 13
+   },
+   "errors": [],
+   "warnings": []
+  },
+  "library_triage_titrate_cql.json": {
+   "counts": {
+    "information": 1
+   },
+   "errors": [],
+   "warnings": []
+  }
+ }
+}

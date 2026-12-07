@@ -1,0 +1,3171 @@
+{
+  "resourceType" : "Bundle",
+  "type" : "collection",
+  "entry" : [{
+    "resource" : {
+      "resourceType" : "OperationOutcome",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>OperationOutcome </b></p><table class=\"grid\"><tr><td><b>Severity</b></td><td><b>Location</b></td><td><b>Code</b></td><td><b>Details</b></td><td><b>Diagnostics</b></td><td><b>Source</b></td></tr><tr><td>Warning</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/</td><td>Invalid Content</td><td>Best Practice Recommendation: In general, all observations should have a performer</td><td/><td>InstanceValidator</td></tr><tr><td>Warning</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/</td><td>Invalid Content</td><td>Best Practice Recommendation: In general, all observations should have an effective[x] ()</td><td/><td>InstanceValidator</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[0].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[0].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[1].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[1].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[2].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[2].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[3].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[4].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[5].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[6].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[7].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[8].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[9].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[10].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[11].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[12].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[13].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[14].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[15].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[16].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[17].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[18].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[19].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[20].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[21].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[22].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[23].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[23].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[24].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[24].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[25].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[25].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[26].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[26].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[27].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[28].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[28].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[29].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[29].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[30].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[31].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[31].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Warning</td><td>Bundle.entry[3].resource/*Condition/1854eb90-46aa-55d2-ac0e-d541f43bdb81*/.code.coding[1].system</td><td>Not Found</td><td>A definition for the code system 'https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[4].resource/*RiskAssessment/d75916a9-6133-55f2-b54d-b23c62cc8c5d*/.method</td><td>Invalid Code</td><td>Binding for path Bundle.entry[4].resource/*RiskAssessment/d75916a9-6133-55f2-b54d-b23c62cc8c5d*/.method in profile StructureDefinition[http://hl7.org/fhir/StructureDefinition/RiskAssessment|4.0.1] has no source, so can't be checked</td><td/><td>InstanceValidator</td></tr><tr><td>Information</td><td>Bundle.entry[4].resource/*RiskAssessment/d75916a9-6133-55f2-b54d-b23c62cc8c5d*/.prediction[0].qualitativeRisk</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[4].resource/*RiskAssessment/d75916a9-6133-55f2-b54d-b23c62cc8c5d*/.prediction[1].outcome</td><td>Invalid Code</td><td>Binding for path Bundle.entry[4].resource/*RiskAssessment/d75916a9-6133-55f2-b54d-b23c62cc8c5d*/.prediction[1].outcome in profile StructureDefinition[http://hl7.org/fhir/StructureDefinition/RiskAssessment|4.0.1] has no source, so can't be checked</td><td/><td>InstanceValidator</td></tr></table></div>"
+      },
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/validator-version",
+        "valueString" : "FHIR Validation tool Version 7.0.8 (Git# f4943db72968). Built 2026-11-26T20:33:11.263Z (11 days old)"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-file",
+        "valueString" : "<repo>\\04_platform\\results\\fhir_validation\\inputs\\bundle_hybrid_stroke.json"
+      }],
+      "issue" : [{
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 44
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 5
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "InstanceValidator"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "All_observations_should_have_a_performer"
+        }],
+        "severity" : "warning",
+        "code" : "invalid",
+        "details" : {
+          "text" : "Best Practice Recommendation: In general, all observations should have a performer"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 44
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 5
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "InstanceValidator"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "All_observations_should_have_an_effectiveDateTime_or_an_effectivePeriod"
+        }],
+        "severity" : "warning",
+        "code" : "invalid",
+        "details" : {
+          "text" : "Best Practice Recommendation: In general, all observations should have an effective[x] ()"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 48
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Observation|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 64
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[0].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 72
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[0].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 82
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[1].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 90
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[1].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 100
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[2].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 108
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[2].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 118
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[3].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 131
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[4].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 142
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[5].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 153
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[6].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 164
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[7].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 175
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[8].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 186
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[9].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 197
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[10].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 208
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[11].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 219
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[12].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 230
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[13].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 241
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[14].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 252
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[15].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 263
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[16].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 274
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[17].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 285
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[18].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 296
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[19].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 307
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[20].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 318
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[21].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 329
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[22].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 340
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[23].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 348
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[23].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 358
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[24].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 366
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[24].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 376
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[25].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 384
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[25].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 394
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[26].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 402
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[26].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 412
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[27].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 425
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[28].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 433
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[28].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 443
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[29].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 451
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[29].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 461
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[30].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 472
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[31].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 480
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/feeb0c12-3340-5156-8625-b645c3fa5578*/.component[31].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 511
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "UNKNOWN_CODESYSTEM_CODING_NOT_CHECKED"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Condition|4.0.1"
+        }],
+        "severity" : "warning",
+        "code" : "not-found",
+        "details" : {
+          "text" : "A definition for the code system 'https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd' could not be found, so this coding was not checked. The CodeableConcept is still valid: another coding is in the value set"
+        },
+        "expression" : ["Bundle.entry[3].resource/*Condition/1854eb90-46aa-55d2-ac0e-d541f43bdb81*/.code.coding[1].system"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 556
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "InstanceValidator"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "Terminology_TX_Binding_NoSource"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/RiskAssessment|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "code-invalid",
+        "details" : {
+          "text" : "Binding for path Bundle.entry[4].resource/*RiskAssessment/d75916a9-6133-55f2-b54d-b23c62cc8c5d*/.method in profile StructureDefinition[http://hl7.org/fhir/StructureDefinition/RiskAssessment|4.0.1] has no source, so can't be checked"
+        },
+        "expression" : ["Bundle.entry[4].resource/*RiskAssessment/d75916a9-6133-55f2-b54d-b23c62cc8c5d*/.method"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 561
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[4].resource/*RiskAssessment/d75916a9-6133-55f2-b54d-b23c62cc8c5d*/.prediction[0].qualitativeRisk"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 572
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "InstanceValidator"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "Terminology_TX_Binding_NoSource"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "code-invalid",
+        "details" : {
+          "text" : "Binding for path Bundle.entry[4].resource/*RiskAssessment/d75916a9-6133-55f2-b54d-b23c62cc8c5d*/.prediction[1].outcome in profile StructureDefinition[http://hl7.org/fhir/StructureDefinition/RiskAssessment|4.0.1] has no source, so can't be checked"
+        },
+        "expression" : ["Bundle.entry[4].resource/*RiskAssessment/d75916a9-6133-55f2-b54d-b23c62cc8c5d*/.prediction[1].outcome"]
+      }]
+    }
+  },
+  {
+    "resource" : {
+      "resourceType" : "OperationOutcome",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>OperationOutcome </b></p><table class=\"grid\"><tr><td><b>Severity</b></td><td><b>Location</b></td><td><b>Code</b></td><td><b>Details</b></td><td><b>Diagnostics</b></td><td><b>Source</b></td></tr><tr><td>Warning</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/</td><td>Invalid Content</td><td>Best Practice Recommendation: In general, all observations should have a performer</td><td/><td>InstanceValidator</td></tr><tr><td>Warning</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/</td><td>Invalid Content</td><td>Best Practice Recommendation: In general, all observations should have an effective[x] ()</td><td/><td>InstanceValidator</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[0].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[0].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[1].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[1].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[2].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[2].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[3].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[4].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[5].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[6].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[7].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[8].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[9].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[10].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[11].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[12].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[13].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[14].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[15].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[16].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[17].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[18].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[19].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[20].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[21].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[22].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[23].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[24].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[24].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[25].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[25].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[26].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[26].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[27].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[27].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[28].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[29].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[29].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[30].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[30].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[31].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[32].code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[32].value.ofType(CodeableConcept)</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[3].resource/*Condition/7272d3f3-5595-576d-ba3f-0ba5d74c4638*/.code</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0 from active ValueSet http://hl7.org/fhir/sid/icd-10/vs|2019-covid-expanded</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>Bundle.entry[4].resource/*RiskAssessment/d1225186-0198-542b-9cc3-85ab4ebce80a*/.method</td><td>Invalid Code</td><td>Binding for path Bundle.entry[4].resource/*RiskAssessment/d1225186-0198-542b-9cc3-85ab4ebce80a*/.method in profile StructureDefinition[http://hl7.org/fhir/StructureDefinition/RiskAssessment|4.0.1] has no source, so can't be checked</td><td/><td>InstanceValidator</td></tr><tr><td>Information</td><td>Bundle.entry[4].resource/*RiskAssessment/d1225186-0198-542b-9cc3-85ab4ebce80a*/.prediction[0].qualitativeRisk</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0</td><td/><td>TerminologyEngine</td></tr></table></div>"
+      },
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/validator-version",
+        "valueString" : "FHIR Validation tool Version 7.0.8 (Git# f4943db72968). Built 2026-11-26T20:33:11.263Z (11 days old)"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-file",
+        "valueString" : "<repo>\\04_platform\\results\\fhir_validation\\inputs\\bundle_rules_only_bppv.json"
+      }],
+      "issue" : [{
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 44
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 5
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "InstanceValidator"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "All_observations_should_have_a_performer"
+        }],
+        "severity" : "warning",
+        "code" : "invalid",
+        "details" : {
+          "text" : "Best Practice Recommendation: In general, all observations should have a performer"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 44
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 5
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "InstanceValidator"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "All_observations_should_have_an_effectiveDateTime_or_an_effectivePeriod"
+        }],
+        "severity" : "warning",
+        "code" : "invalid",
+        "details" : {
+          "text" : "Best Practice Recommendation: In general, all observations should have an effective[x] ()"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 48
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Observation|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 64
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[0].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 72
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[0].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 82
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[1].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 90
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[1].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 100
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[2].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 108
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[2].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 118
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[3].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 131
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[4].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 144
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[5].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 155
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[6].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 166
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[7].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 177
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[8].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 188
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[9].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 199
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[10].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 210
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[11].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 221
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[12].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 232
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[13].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 243
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[14].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 254
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[15].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 265
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[16].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 276
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[17].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 287
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[18].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 298
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[19].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 309
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[20].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 320
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[21].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 331
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[22].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 342
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[23].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 353
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[24].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 361
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[24].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 371
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[25].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 379
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[25].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 389
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[26].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 397
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[26].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 407
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[27].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 415
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[27].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 425
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[28].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 438
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[29].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 446
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[29].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 456
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[30].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 464
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[30].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 474
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[31].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 485
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[32].code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 493
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[2].resource/*Observation/df8b939b-dfce-577b-b267-4c152cb9f2dd*/.component[32].value.ofType(CodeableConcept)"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 524
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT_SRC_STATUS"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Condition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0 from active ValueSet http://hl7.org/fhir/sid/icd-10/vs|2019-covid-expanded"
+        },
+        "expression" : ["Bundle.entry[3].resource/*Condition/7272d3f3-5595-576d-ba3f-0ba5d74c4638*/.code"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 560
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "InstanceValidator"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "Terminology_TX_Binding_NoSource"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/RiskAssessment|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "code-invalid",
+        "details" : {
+          "text" : "Binding for path Bundle.entry[4].resource/*RiskAssessment/d1225186-0198-542b-9cc3-85ab4ebce80a*/.method in profile StructureDefinition[http://hl7.org/fhir/StructureDefinition/RiskAssessment|4.0.1] has no source, so can't be checked"
+        },
+        "expression" : ["Bundle.entry[4].resource/*RiskAssessment/d1225186-0198-542b-9cc3-85ab4ebce80a*/.method"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 565
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 8
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/Encounter|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd|0.1.0"
+        },
+        "expression" : ["Bundle.entry[4].resource/*RiskAssessment/d1225186-0198-542b-9cc3-85ab4ebce80a*/.prediction[0].qualitativeRisk"]
+      }]
+    }
+  },
+  {
+    "resource" : {
+      "resourceType" : "OperationOutcome",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>OperationOutcome </b></p><p>All OK</p><table class=\"grid\"><tr><td><b>Severity</b></td><td><b>Location</b></td><td><b>Code</b></td><td><b>Details</b></td><td><b>Diagnostics</b></td><td><b>Source</b></td></tr><tr><td>Information</td><td>PlanDefinition.action[0].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[1].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[2].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[3].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[4].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[5].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[6].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[7].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[8].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[9].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[10].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[11].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr><tr><td>Information</td><td>PlanDefinition.action[12].code[0]</td><td>Business Rule Violation</td><td>Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0</td><td/><td>TerminologyEngine</td></tr></table></div>"
+      },
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/validator-version",
+        "valueString" : "FHIR Validation tool Version 7.0.8 (Git# f4943db72968). Built 2026-11-26T20:33:11.263Z (11 days old)"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-file",
+        "valueString" : "<repo>\\04_platform\\results\\fhir_validation\\inputs\\plandefinition_triage_titrate.json"
+      }],
+      "issue" : [{
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 40
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[0].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 83
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[1].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 126
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[2].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 169
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[3].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 211
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[4].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 254
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[5].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 297
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[6].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 340
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[7].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 382
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[8].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 424
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[9].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 466
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[10].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 509
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[11].code[0]"]
+      },
+      {
+        "extension" : [{
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-line",
+          "valueInteger" : 552
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-col",
+          "valueInteger" : 6
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-source",
+          "valueString" : "TerminologyEngine"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+          "valueCode" : "MSG_DRAFT"
+        },
+        {
+          "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-context",
+          "valueString" : "http://hl7.org/fhir/StructureDefinition/PlanDefinition|4.0.1"
+        }],
+        "severity" : "information",
+        "code" : "business-rule",
+        "details" : {
+          "text" : "Reference to draft CodeSystem https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason|0.1.0"
+        },
+        "expression" : ["PlanDefinition.action[12].code[0]"]
+      }]
+    }
+  },
+  {
+    "resource" : {
+      "resourceType" : "OperationOutcome",
+      "text" : {
+        "status" : "generated",
+        "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>OperationOutcome </b></p><p>All OK</p><table class=\"grid\"><tr><td><b>Severity</b></td><td><b>Location</b></td><td><b>Code</b></td><td><b>Details</b></td><td><b>Diagnostics</b></td></tr><tr><td>Information</td><td/><td>Informational Note</td><td>All OK</td><td/></tr></table></div>"
+      },
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/validator-version",
+        "valueString" : "FHIR Validation tool Version 7.0.8 (Git# f4943db72968). Built 2026-11-26T20:33:11.263Z (11 days old)"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-file",
+        "valueString" : "<repo>\\04_platform\\results\\fhir_validation\\inputs\\library_triage_titrate_cql.json"
+      }],
+      "issue" : [{
+        "severity" : "information",
+        "code" : "informational",
+        "details" : {
+          "text" : "All OK"
+        }
+      }]
+    }
+  }]
+}

@@ -1,0 +1,615 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "entry": [
+  {
+   "fullUrl": "urn:uuid:0b6322c3-780d-5360-9c10-ca0adaf06ad0",
+   "resource": {
+    "resourceType": "Patient",
+    "id": "0b6322c3-780d-5360-9c10-ca0adaf06ad0",
+    "gender": "female",
+    "extension": [
+     {
+      "url": "https://github.com/prof-chatchai/OVD-CDM/StructureDefinition/age-at-encounter",
+      "valueInteger": 56
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Pseudonymous adult, age 56</p></div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:9dddd15b-759e-590a-844e-4d4e2076d5b0",
+   "resource": {
+    "resourceType": "Encounter",
+    "id": "9dddd15b-759e-590a-844e-4d4e2076d5b0",
+    "status": "finished",
+    "class": {
+     "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+     "code": "AMB"
+    },
+    "subject": {
+     "reference": "urn:uuid:0b6322c3-780d-5360-9c10-ca0adaf06ad0"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Dizziness encounter (synthetic)</p></div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:feeb0c12-3340-5156-8625-b645c3fa5578",
+   "resource": {
+    "resourceType": "Observation",
+    "id": "feeb0c12-3340-5156-8625-b645c3fa5578",
+    "status": "final",
+    "code": {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+       "code": "ovd-encounter-findings"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:0b6322c3-780d-5360-9c10-ca0adaf06ad0"
+    },
+    "encounter": {
+     "reference": "urn:uuid:9dddd15b-759e-590a-844e-4d4e2076d5b0"
+    },
+    "component": [
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "timing.onset"
+        }
+       ]
+      },
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "sudden"
+        }
+       ]
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "timing.pattern"
+        }
+       ]
+      },
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "continuous"
+        }
+       ]
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "timing.episode_duration"
+        }
+       ]
+      },
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "gt_24h"
+        }
+       ]
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "timing.symptom_days"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 4.8
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "triggers.positional_lying_rolling"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "triggers.standing_up"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "triggers.head_movement"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "triggers.post_exposure"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "triggers.loud_sound_or_pressure"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "triggers.spontaneous"
+        }
+       ]
+      },
+      "valueBoolean": true
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.nausea_vomiting"
+        }
+       ]
+      },
+      "valueBoolean": true
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.hearing_loss"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.tinnitus"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.aural_fullness"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.headache"
+        }
+       ]
+      },
+      "valueBoolean": true
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.photophobia_phonophobia"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.neck_pain"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.diplopia"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.dysarthria"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.dysphagia"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.ataxia_limb"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.chest_pain_palpitations"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "associated.anxiety_avoidance"
+        }
+       ]
+      },
+      "valueBoolean": true
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "bedside_exam.spontaneous_nystagmus"
+        }
+       ]
+      },
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "vertical_or_torsional"
+        }
+       ]
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "bedside_exam.head_impulse"
+        }
+       ]
+      },
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "not_done"
+        }
+       ]
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "bedside_exam.skew"
+        }
+       ]
+      },
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "absent"
+        }
+       ]
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "bedside_exam.finger_rub_new_loss"
+        }
+       ]
+      },
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "no"
+        }
+       ]
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "bedside_exam.gait_grade"
+        }
+       ]
+      },
+      "valueQuantity": {
+       "value": 3
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "bedside_exam.dix_hallpike"
+        }
+       ]
+      },
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "not_done"
+        }
+       ]
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "bedside_exam.supine_roll"
+        }
+       ]
+      },
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "not_done"
+        }
+       ]
+      }
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "bedside_exam.focal_neuro_deficit"
+        }
+       ]
+      },
+      "valueBoolean": false
+     },
+     {
+      "code": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "bedside_exam.romberg"
+        }
+       ]
+      },
+      "valueCodeableConcept": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "not_done"
+        }
+       ]
+      }
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>32 OVD-CDM findings (timing, triggers, symptoms, exam)</p></div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:1854eb90-46aa-55d2-ac0e-d541f43bdb81",
+   "resource": {
+    "resourceType": "Condition",
+    "id": "1854eb90-46aa-55d2-ac0e-d541f43bdb81",
+    "category": [
+     {
+      "coding": [
+       {
+        "system": "http://terminology.hl7.org/CodeSystem/condition-category",
+        "code": "encounter-diagnosis"
+       }
+      ]
+     }
+    ],
+    "code": {
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10",
+       "code": "I63.9"
+      },
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+       "code": "POSTERIOR_STROKE_TIA"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:0b6322c3-780d-5360-9c10-ca0adaf06ad0"
+    },
+    "encounter": {
+     "reference": "urn:uuid:9dddd15b-759e-590a-844e-4d4e2076d5b0"
+    },
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Final diagnosis POSTERIOR_STROKE_TIA</p></div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:d75916a9-6133-55f2-b54d-b23c62cc8c5d",
+   "resource": {
+    "resourceType": "RiskAssessment",
+    "id": "d75916a9-6133-55f2-b54d-b23c62cc8c5d",
+    "status": "final",
+    "meta": {
+     "security": [
+      {
+       "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationValue",
+       "code": "AIAST",
+       "display": "Artificial Intelligence asserted"
+      }
+     ]
+    },
+    "subject": {
+     "reference": "urn:uuid:0b6322c3-780d-5360-9c10-ca0adaf06ad0"
+    },
+    "encounter": {
+     "reference": "urn:uuid:9dddd15b-759e-590a-844e-4d4e2076d5b0"
+    },
+    "method": {
+     "text": "tt-xai-0.1.0-synthetic-seed5"
+    },
+    "prediction": [
+     {
+      "qualitativeRisk": {
+       "coding": [
+        {
+         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+         "code": "URGENT"
+        }
+       ]
+      },
+      "rationale": "TiTrATE syndrome S_AVS; rule level URGENT. Red flags: RF_GAIT_SEVERE, RF_HINTS_CENTRAL, ML_CENTRAL_NOT_EXCLUDED. P(dangerous central)=0.64; NOT excluded at certified bound. Differential: POSTERIOR_STROKE_TIA 0.47, CENTRAL_OTHER 0.24, VESTIBULAR_NEURITIS 0.18."
+     },
+     {
+      "outcome": {
+       "text": "dangerous central cause"
+      },
+      "probabilityDecimal": 0.638
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Disposition URGENT</p></div>"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:uuid:4fd8ee0e-af81-5f14-9ef3-6898c458e0d5",
+   "resource": {
+    "resourceType": "Provenance",
+    "id": "4fd8ee0e-af81-5f14-9ef3-6898c458e0d5",
+    "target": [
+     {
+      "reference": "urn:uuid:9dddd15b-759e-590a-844e-4d4e2076d5b0"
+     }
+    ],
+    "recorded": "2026-12-03T05:29:00Z",
+    "agent": [
+     {
+      "who": {
+       "display": "generator"
+      }
+     }
+    ],
+    "extension": [
+     {
+      "url": "https://github.com/prof-chatchai/OVD-CDM/StructureDefinition/synthetic",
+      "valueBoolean": true
+     }
+    ],
+    "text": {
+     "status": "generated",
+     "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Record provenance; synthetic=True</p></div>"
+    }
+   }
+  }
+ ]
+}

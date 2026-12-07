@@ -1,0 +1,34 @@
+FHIR Validation tool Version 7.0.8 (Git# f4943db72968). Built 2026-11-26T20:33:11.263Z (11 days old)
+  Java:   21.0.13.1 from <tools>\jre\jdk-21.0.13.1+2-jre on amd64 (64bit). 4060MB available
+  Paths:  Current = <repo>\04_platform, Package Cache = ~\.fhir\packages
+  Params: <repo>\04_platform\results\fhir_validation\inputs\bundle_hybrid_stroke.json <repo>\04_platform\results\fhir_validation\inputs\bundle_rules_only_bppv.json <repo>\04_platform\results\fhir_validation\inputs\plandefinition_triage_titrate.json <repo>\04_platform\results\fhir_validation\inputs\library_triage_titrate_cql.json -version 4.0.1 -ig <repo>\03_standard\fhir -output <repo>\04_platform\results\fhir_validation\outcome.json
+  Locale: United States/US
+  Jurisdiction: United States of America
+Loading
+  Loading FHIR v4.0.1 from hl7.fhir.r4.core#4.0.1
+  Load hl7.terminology.r4#6.2.0 - 4288 resources (01:05.081)
+  Load hl7.fhir.uv.extensions.r4#5.2.0 - 759 resources (00:36.411)
+  Loaded FHIR - 8265 resources (00:00.000)
+  Terminology Cache at ~\AppData\Local\Temp\default-tx-cache\r4
+  Terminology server https://tx.fhir.org - Version Connected to Terminology Server at https://tx.fhir.org (00:02.875)
+  Load hl7.terminology#7.5.0 - 4190 resources (00:01.804)
+  Load hl7.terminology.r5#7.5.0 - 4190 resources (00:01.228)
+  Load hl7.fhir.uv.extensions#5.4.1 - 885 resources (00:01.684)
+  Load <repo>\03_standard\fhir - 4 resources (00:00.070)
+  Package Summary: [hl7.fhir.r4.core#4.0.1, hl7.fhir.xver-extensions#0.1.0, hl7.terminology.r4#6.2.0, hl7.fhir.uv.extensions.r4#5.2.0, hl7.terminology#7.5.0, hl7.terminology.r5#7.5.0, hl7.fhir.uv.extensions#5.4.1]
+  Get set... 
+  ...go! (00:38.598)
+Cached new session. Cache size = 1
+Sources to validate: <repo>\04_platform\results\fhir_validation\inputs\bundle_hybrid_stroke.json<repo>\04_platform\results\fhir_validation\inputs\bundle_rules_only_bppv.json<repo>\04_platform\results\fhir_validation\inputs\plandefinition_triage_titrate.json<repo>\04_platform\results\fhir_validation\inputs\library_triage_titrate_cql.json
+Validating
+  Validate <repo>\04_platform\results\fhir_validation\inputs\bundle_hybrid_stroke.json
+ 00:02.572
+  Validate <repo>\04_platform\results\fhir_validation\inputs\bundle_rules_only_bppv.json
+ 00:00.228
+  Validate <repo>\04_platform\results\fhir_validation\inputs\plandefinition_triage_titrate.json
+ 00:24.035
+  Validate <repo>\04_platform\results\fhir_validation\inputs\library_triage_titrate_cql.json
+ 00:00.279
+Done. Times: Loading: 02:27.927, validation: 00:27.117 (#4). Memory = 424Mb
+
+Done. Times: Loading: 02:27.927, validation: 00:27.117 (#4). Max Memory = 3Gb

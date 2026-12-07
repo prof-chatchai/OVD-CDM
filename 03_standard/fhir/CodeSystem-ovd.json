@@ -1,0 +1,634 @@
+{
+ "resourceType": "CodeSystem",
+ "id": "ovd",
+ "url": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
+ "version": "0.1.0",
+ "name": "OVDCDM",
+ "status": "draft",
+ "content": "complete",
+ "caseSensitive": true,
+ "description": "OVD-CDM field names, enumerated values, labels, TiTrATE syndromes and dispositions (local codes pending SNOMED/LOINC binding).",
+ "count": 155,
+ "concept": [
+  {
+   "code": "1h_to_24h",
+   "display": "1h to 24h"
+  },
+  {
+   "code": "1min_to_1h",
+   "display": "1min to 1h"
+  },
+  {
+   "code": "BPPV",
+   "display": "BPPV"
+  },
+  {
+   "code": "CENTRAL_OTHER",
+   "display": "CENTRAL OTHER"
+  },
+  {
+   "code": "CHRONIC",
+   "display": "CHRONIC"
+  },
+  {
+   "code": "FUNCTIONAL_PPPD",
+   "display": "FUNCTIONAL PPPD"
+  },
+  {
+   "code": "MENIERE",
+   "display": "MENIERE"
+  },
+  {
+   "code": "NON_URGENT",
+   "display": "NON URGENT"
+  },
+  {
+   "code": "OBSERVE",
+   "display": "OBSERVE"
+  },
+  {
+   "code": "ORTHOSTATIC_CARDIO",
+   "display": "ORTHOSTATIC CARDIO"
+  },
+  {
+   "code": "POSTERIOR_STROKE_TIA",
+   "display": "POSTERIOR STROKE TIA"
+  },
+  {
+   "code": "S_AVS",
+   "display": "S AVS"
+  },
+  {
+   "code": "S_EVS",
+   "display": "S EVS"
+  },
+  {
+   "code": "T_AVS",
+   "display": "T AVS"
+  },
+  {
+   "code": "T_EVS",
+   "display": "T EVS"
+  },
+  {
+   "code": "UNDETERMINED",
+   "display": "UNDETERMINED"
+  },
+  {
+   "code": "URGENT",
+   "display": "URGENT"
+  },
+  {
+   "code": "VESTIBULAR_MIGRAINE",
+   "display": "VESTIBULAR MIGRAINE"
+  },
+  {
+   "code": "VESTIBULAR_NEURITIS",
+   "display": "VESTIBULAR NEURITIS"
+  },
+  {
+   "code": "abnormal",
+   "display": "abnormal"
+  },
+  {
+   "code": "abnormal_unilateral",
+   "display": "abnormal unilateral"
+  },
+  {
+   "code": "absent",
+   "display": "absent"
+  },
+  {
+   "code": "ancillary_tests.audiometry_low_freq_snhl",
+   "display": "ancillary tests / audiometry low freq snhl"
+  },
+  {
+   "code": "ancillary_tests.caloric_canal_paresis_pct",
+   "display": "ancillary tests / caloric canal paresis pct"
+  },
+  {
+   "code": "ancillary_tests.ecg_abnormal",
+   "display": "ancillary tests / ecg abnormal"
+  },
+  {
+   "code": "ancillary_tests.glucose_mg_dl",
+   "display": "ancillary tests / glucose mg dl"
+  },
+  {
+   "code": "ancillary_tests.vemp_abnormal",
+   "display": "ancillary tests / vemp abnormal"
+  },
+  {
+   "code": "ancillary_tests.vhit_gain_affected",
+   "display": "ancillary tests / vhit gain affected"
+  },
+  {
+   "code": "anonymous_selfcheck",
+   "display": "anonymous selfcheck"
+  },
+  {
+   "code": "associated.anxiety_avoidance",
+   "display": "associated / anxiety avoidance"
+  },
+  {
+   "code": "associated.ataxia_limb",
+   "display": "associated / ataxia limb"
+  },
+  {
+   "code": "associated.aural_fullness",
+   "display": "associated / aural fullness"
+  },
+  {
+   "code": "associated.chest_pain_palpitations",
+   "display": "associated / chest pain palpitations"
+  },
+  {
+   "code": "associated.diplopia",
+   "display": "associated / diplopia"
+  },
+  {
+   "code": "associated.dysarthria",
+   "display": "associated / dysarthria"
+  },
+  {
+   "code": "associated.dysphagia",
+   "display": "associated / dysphagia"
+  },
+  {
+   "code": "associated.facial_weakness",
+   "display": "associated / facial weakness"
+  },
+  {
+   "code": "associated.headache",
+   "display": "associated / headache"
+  },
+  {
+   "code": "associated.hearing_loss",
+   "display": "associated / hearing loss"
+  },
+  {
+   "code": "associated.limb_weakness_numbness",
+   "display": "associated / limb weakness numbness"
+  },
+  {
+   "code": "associated.nausea_vomiting",
+   "display": "associated / nausea vomiting"
+  },
+  {
+   "code": "associated.neck_pain",
+   "display": "associated / neck pain"
+  },
+  {
+   "code": "associated.photophobia_phonophobia",
+   "display": "associated / photophobia phonophobia"
+  },
+  {
+   "code": "associated.severe_sudden_headache",
+   "display": "associated / severe sudden headache"
+  },
+  {
+   "code": "associated.syncope",
+   "display": "associated / syncope"
+  },
+  {
+   "code": "associated.tinnitus",
+   "display": "associated / tinnitus"
+  },
+  {
+   "code": "bedside_exam.dix_hallpike",
+   "display": "bedside exam / dix hallpike"
+  },
+  {
+   "code": "bedside_exam.finger_rub_new_loss",
+   "display": "bedside exam / finger rub new loss"
+  },
+  {
+   "code": "bedside_exam.focal_neuro_deficit",
+   "display": "bedside exam / focal neuro deficit"
+  },
+  {
+   "code": "bedside_exam.gait_grade",
+   "display": "bedside exam / gait grade"
+  },
+  {
+   "code": "bedside_exam.head_impulse",
+   "display": "bedside exam / head impulse"
+  },
+  {
+   "code": "bedside_exam.romberg",
+   "display": "bedside exam / romberg"
+  },
+  {
+   "code": "bedside_exam.skew",
+   "display": "bedside exam / skew"
+  },
+  {
+   "code": "bedside_exam.spontaneous_nystagmus",
+   "display": "bedside exam / spontaneous nystagmus"
+  },
+  {
+   "code": "bedside_exam.supine_roll",
+   "display": "bedside exam / supine roll"
+  },
+  {
+   "code": "clinical",
+   "display": "clinical"
+  },
+  {
+   "code": "consensus",
+   "display": "consensus"
+  },
+  {
+   "code": "consensus_panel",
+   "display": "consensus panel"
+  },
+  {
+   "code": "continuous",
+   "display": "continuous"
+  },
+  {
+   "code": "demographics.age_years",
+   "display": "demographics / age years"
+  },
+  {
+   "code": "demographics.sex",
+   "display": "demographics / sex"
+  },
+  {
+   "code": "descriptors.lightheaded_presyncope",
+   "display": "descriptors / lightheaded presyncope"
+  },
+  {
+   "code": "descriptors.nonspecific",
+   "display": "descriptors / nonspecific"
+  },
+  {
+   "code": "descriptors.spinning",
+   "display": "descriptors / spinning"
+  },
+  {
+   "code": "descriptors.unsteadiness",
+   "display": "descriptors / unsteadiness"
+  },
+  {
+   "code": "direction_changing",
+   "display": "direction changing"
+  },
+  {
+   "code": "ec_waiver",
+   "display": "ec waiver"
+  },
+  {
+   "code": "ed",
+   "display": "ed"
+  },
+  {
+   "code": "ed_physician",
+   "display": "ed physician"
+  },
+  {
+   "code": "ent",
+   "display": "ent"
+  },
+  {
+   "code": "ent_opd",
+   "display": "ent opd"
+  },
+  {
+   "code": "episodic",
+   "display": "episodic"
+  },
+  {
+   "code": "family_doctor",
+   "display": "family doctor"
+  },
+  {
+   "code": "female",
+   "display": "female"
+  },
+  {
+   "code": "follow_up",
+   "display": "follow up"
+  },
+  {
+   "code": "generator",
+   "display": "generator"
+  },
+  {
+   "code": "gradual",
+   "display": "gradual"
+  },
+  {
+   "code": "gt_24h",
+   "display": "gt 24h"
+  },
+  {
+   "code": "history.atrial_fibrillation",
+   "display": "history / atrial fibrillation"
+  },
+  {
+   "code": "history.diabetes",
+   "display": "history / diabetes"
+  },
+  {
+   "code": "history.dyslipidemia",
+   "display": "history / dyslipidemia"
+  },
+  {
+   "code": "history.head_trauma_recent",
+   "display": "history / head trauma recent"
+  },
+  {
+   "code": "history.hypertension",
+   "display": "history / hypertension"
+  },
+  {
+   "code": "history.migraine_history",
+   "display": "history / migraine history"
+  },
+  {
+   "code": "history.new_medication_or_toxin",
+   "display": "history / new medication or toxin"
+  },
+  {
+   "code": "history.prior_similar_episodes",
+   "display": "history / prior similar episodes"
+  },
+  {
+   "code": "history.prior_stroke_tia",
+   "display": "history / prior stroke tia"
+  },
+  {
+   "code": "history.recent_viral_illness",
+   "display": "history / recent viral illness"
+  },
+  {
+   "code": "history.smoking",
+   "display": "history / smoking"
+  },
+  {
+   "code": "imaging",
+   "display": "imaging"
+  },
+  {
+   "code": "imaging.ct_head",
+   "display": "imaging / ct head"
+  },
+  {
+   "code": "imaging.cta_mra",
+   "display": "imaging / cta mra"
+  },
+  {
+   "code": "imaging.mri_dwi",
+   "display": "imaging / mri dwi"
+  },
+  {
+   "code": "informed_consent",
+   "display": "informed consent"
+  },
+  {
+   "code": "lt_1min",
+   "display": "lt 1min"
+  },
+  {
+   "code": "male",
+   "display": "male"
+  },
+  {
+   "code": "negative",
+   "display": "negative"
+  },
+  {
+   "code": "neuro_opd",
+   "display": "neuro opd"
+  },
+  {
+   "code": "neurologist",
+   "display": "neurologist"
+  },
+  {
+   "code": "no",
+   "display": "no"
+  },
+  {
+   "code": "normal",
+   "display": "normal"
+  },
+  {
+   "code": "not_applicable_synthetic",
+   "display": "not applicable synthetic"
+  },
+  {
+   "code": "not_done",
+   "display": "not done"
+  },
+  {
+   "code": "nurse",
+   "display": "nurse"
+  },
+  {
+   "code": "other",
+   "display": "other"
+  },
+  {
+   "code": "outcome.adjudicated_by",
+   "display": "outcome / adjudicated by"
+  },
+  {
+   "code": "outcome.confirmation",
+   "display": "outcome / confirmation"
+  },
+  {
+   "code": "outcome.final_diagnosis",
+   "display": "outcome / final diagnosis"
+  },
+  {
+   "code": "outcome.follow_up_days",
+   "display": "outcome / follow up days"
+  },
+  {
+   "code": "outcome.icd10",
+   "display": "outcome / icd10"
+  },
+  {
+   "code": "outcome.stroke_within_30d",
+   "display": "outcome / stroke within 30d"
+  },
+  {
+   "code": "ovd-encounter-findings",
+   "display": "ovd-encounter-findings"
+  },
+  {
+   "code": "patient_app",
+   "display": "patient app"
+  },
+  {
+   "code": "patient_self",
+   "display": "patient self"
+  },
+  {
+   "code": "positive_atypical",
+   "display": "positive atypical"
+  },
+  {
+   "code": "positive_other",
+   "display": "positive other"
+  },
+  {
+   "code": "positive_posterior",
+   "display": "positive posterior"
+  },
+  {
+   "code": "positive_typical",
+   "display": "positive typical"
+  },
+  {
+   "code": "present",
+   "display": "present"
+  },
+  {
+   "code": "primary_care",
+   "display": "primary care"
+  },
+  {
+   "code": "proms.dhi_emotional",
+   "display": "proms / dhi emotional"
+  },
+  {
+   "code": "proms.dhi_functional",
+   "display": "proms / dhi functional"
+  },
+  {
+   "code": "proms.dhi_physical",
+   "display": "proms / dhi physical"
+  },
+  {
+   "code": "proms.dhi_total",
+   "display": "proms / dhi total"
+  },
+  {
+   "code": "provenance.consent_basis",
+   "display": "provenance / consent basis"
+  },
+  {
+   "code": "provenance.deidentified",
+   "display": "provenance / deidentified"
+  },
+  {
+   "code": "provenance.generator_seed",
+   "display": "provenance / generator seed"
+  },
+  {
+   "code": "provenance.recorder_role",
+   "display": "provenance / recorder role"
+  },
+  {
+   "code": "provenance.site_code",
+   "display": "provenance / site code"
+  },
+  {
+   "code": "provenance.source",
+   "display": "provenance / source"
+  },
+  {
+   "code": "provenance.synthetic",
+   "display": "provenance / synthetic"
+  },
+  {
+   "code": "sudden",
+   "display": "sudden"
+  },
+  {
+   "code": "synthetic",
+   "display": "synthetic"
+  },
+  {
+   "code": "synthetic_ground_truth",
+   "display": "synthetic ground truth"
+  },
+  {
+   "code": "timing.episode_duration",
+   "display": "timing / episode duration"
+  },
+  {
+   "code": "timing.episodes_count",
+   "display": "timing / episodes count"
+  },
+  {
+   "code": "timing.onset",
+   "display": "timing / onset"
+  },
+  {
+   "code": "timing.pattern",
+   "display": "timing / pattern"
+  },
+  {
+   "code": "timing.symptom_days",
+   "display": "timing / symptom days"
+  },
+  {
+   "code": "triggers.head_movement",
+   "display": "triggers / head movement"
+  },
+  {
+   "code": "triggers.loud_sound_or_pressure",
+   "display": "triggers / loud sound or pressure"
+  },
+  {
+   "code": "triggers.positional_lying_rolling",
+   "display": "triggers / positional lying rolling"
+  },
+  {
+   "code": "triggers.post_exposure",
+   "display": "triggers / post exposure"
+  },
+  {
+   "code": "triggers.spontaneous",
+   "display": "triggers / spontaneous"
+  },
+  {
+   "code": "triggers.standing_up",
+   "display": "triggers / standing up"
+  },
+  {
+   "code": "unidirectional_horizontal",
+   "display": "unidirectional horizontal"
+  },
+  {
+   "code": "unknown",
+   "display": "unknown"
+  },
+  {
+   "code": "vertical_or_torsional",
+   "display": "vertical or torsional"
+  },
+  {
+   "code": "vitals.dbp",
+   "display": "vitals / dbp"
+  },
+  {
+   "code": "vitals.hr",
+   "display": "vitals / hr"
+  },
+  {
+   "code": "vitals.orthostatic_sbp_drop",
+   "display": "vitals / orthostatic sbp drop"
+  },
+  {
+   "code": "vitals.sbp",
+   "display": "vitals / sbp"
+  },
+  {
+   "code": "vitals.spo2",
+   "display": "vitals / spo2"
+  },
+  {
+   "code": "vitals.temp_c",
+   "display": "vitals / temp c"
+  },
+  {
+   "code": "yes",
+   "display": "yes"
+  }
+ ]
+}

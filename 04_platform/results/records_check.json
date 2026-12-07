@@ -1,0 +1,41 @@
+{
+ "n": 1500,
+ "seed": 2026,
+ "schema_invalid_records": 0,
+ "data_quality": {
+  "n_records": 1500,
+  "validity_schema_conformant": 1.0,
+  "completeness_key_fields": {
+   "timing.pattern": 1.0,
+   "timing.episode_duration": 1.0,
+   "timing.symptom_days": 1.0,
+   "triggers.spontaneous": 1.0,
+   "bedside_exam.spontaneous_nystagmus": 0.763,
+   "bedside_exam.head_impulse": 0.733,
+   "bedside_exam.skew": 0.743,
+   "bedside_exam.gait_grade": 1.0,
+   "bedside_exam.dix_hallpike": 0.758,
+   "outcome.final_diagnosis": 1.0
+  },
+  "consistency_titrate_violations": 0,
+  "conformance_levels": {
+   "L2": 1273,
+   "L1": 227
+  },
+  "label_confirmation": {
+   "synthetic_ground_truth": 1500
+  },
+  "label_balance": {
+   "BPPV": 348,
+   "POSTERIOR_STROKE_TIA": 161,
+   "VESTIBULAR_MIGRAINE": 205,
+   "MENIERE": 116,
+   "VESTIBULAR_NEURITIS": 177,
+   "ORTHOSTATIC_CARDIO": 219,
+   "FUNCTIONAL_PPPD": 200,
+   "CENTRAL_OTHER": 74
+  },
+  "provenance_synthetic_share": 1.0,
+  "standard_mapping_note": "Characteristics mapped to ISO/IEC 25012 / 5259-2 and IEEE 2801-2022 by the authors; not a conformity assessment."
+ }
+}

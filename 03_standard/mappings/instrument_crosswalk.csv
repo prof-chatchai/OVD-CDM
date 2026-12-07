@@ -1,0 +1,16 @@
+ovd_field,ONE_concept,DizzyReg_concept,DHI_concept,VSS_concept,source_variable_name,status
+timing.episode_duration,symptom duration,vertigo duration,,attack duration items,TO_FILL_FROM_CODEBOOK,concept-level only
+timing.pattern,course of symptoms,course (episodic/continuous),,,TO_FILL_FROM_CODEBOOK,concept-level only
+triggers.positional_lying_rolling,positional provocation,triggers,item: turning in bed,,TO_FILL_FROM_CODEBOOK,concept-level only
+triggers.head_movement,head movement provocation,triggers,item: quick head movements,,TO_FILL_FROM_CODEBOOK,concept-level only
+triggers.standing_up,orthostatic provocation,triggers,item: getting out of bed,,TO_FILL_FROM_CODEBOOK,concept-level only
+associated.hearing_loss,hearing loss,hearing loss,,,TO_FILL_FROM_CODEBOOK,concept-level only
+associated.tinnitus,tinnitus,tinnitus,,,TO_FILL_FROM_CODEBOOK,concept-level only
+associated.headache,headache,headache/migraine,,,TO_FILL_FROM_CODEBOOK,concept-level only
+associated.nausea_vomiting,nausea/vomiting,autonomic symptoms,,autonomic subscale,TO_FILL_FROM_CODEBOOK,concept-level only
+bedside_exam.head_impulse,,head impulse / vHIT,,,TO_FILL_FROM_CODEBOOK,concept-level only
+bedside_exam.spontaneous_nystagmus,nystagmus findings,nystagmus,,,TO_FILL_FROM_CODEBOOK,concept-level only
+ancillary_tests.caloric_canal_paresis_pct,caloric test,caloric test,,,TO_FILL_FROM_CODEBOOK,concept-level only
+ancillary_tests.vemp_abnormal,,VEMP,,,TO_FILL_FROM_CODEBOOK,concept-level only
+proms.dhi_total,,DHI score,total 0-100,,DHI items 1-25,standard instrument
+outcome.final_diagnosis,diagnosis,diagnosis,,,TO_FILL_FROM_CODEBOOK,concept-level only

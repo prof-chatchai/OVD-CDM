@@ -1,0 +1,748 @@
+{
+ "resourceType": "PlanDefinition",
+ "id": "triage-titrate",
+ "url": "https://github.com/prof-chatchai/OVD-CDM/PlanDefinition/triage-titrate",
+ "version": "0.3.0",
+ "name": "TriageTiTrATE",
+ "title": "Triage-TiTrATE rule set for adult acute dizziness (DRAFT)",
+ "type": {
+  "coding": [
+   {
+    "system": "http://terminology.hl7.org/CodeSystem/plan-definition-type",
+    "code": "eca-rule"
+   }
+  ]
+ },
+ "status": "draft",
+ "experimental": true,
+ "description": "Red flags -> TiTrATE syndrome -> GRACE-3 targeted exam -> disposition. Decision support only; pending clinical sign-off.",
+ "relatedArtifact": [
+  {
+   "type": "citation",
+   "display": "Edlow JA et al. GRACE-3. Acad Emerg Med 2023",
+   "url": "https://doi.org/10.1111/acem.14728"
+  },
+  {
+   "type": "citation",
+   "display": "Newman-Toker DE, Edlow JA. TiTrATE. Neurol Clin 2015",
+   "url": "https://doi.org/10.1016/j.ncl.2015.04.011"
+  }
+ ],
+ "library": [
+  "https://github.com/prof-chatchai/OVD-CDM/Library/TriageTiTrATE"
+ ],
+ "action": [
+  {
+   "id": "RF_FOCAL_NEURO",
+   "title": "Focal neurological symptom or sign (diplopia, dysarthria, dysphagia, limb/facial weakness, limb ataxia)",
+   "description": "มีอาการ/อาการแสดงทางระบบประสาทเฉพาะที่ (เห็นภาพซ้อน พูดไม่ชัด กลืนลำบาก แขนขา/หน้าอ่อนแรง เดินเซแขนขาไม่ประสาน)",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_FOCAL_NEURO"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-identifier",
+      "expression": "RF_FOCAL_NEURO",
+      "description": "any of diplopia, dysarthria, dysphagia, limb weakness/numbness, facial weakness, limb ataxia, focal deficit = true"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_SEVERE_HEADACHE",
+   "title": "Sudden severe headache",
+   "description": "ปวดศีรษะรุนแรงเฉียบพลัน",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_SEVERE_HEADACHE"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-identifier",
+      "expression": "RF_SEVERE_HEADACHE",
+      "description": "severe_sudden_headache = true"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_CARDIO",
+   "title": "Syncope, chest pain/palpitations or abnormal ECG",
+   "description": "หมดสติ เจ็บหน้าอก/ใจสั่น หรือคลื่นไฟฟ้าหัวใจผิดปกติ",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_CARDIO"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-identifier",
+      "expression": "RF_CARDIO",
+      "description": "syncope or chest_pain_palpitations or ecg_abnormal = true"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_VITALS",
+   "title": "Unstable vital signs",
+   "description": "สัญญาณชีพไม่คงที่",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_VITALS"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/plain",
+      "expression": "SBP < 90 or SBP >= 220 or HR < 40 or HR > 130 or SpO2 < 92"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_GAIT_SEVERE",
+   "title": "Cannot walk or stand unaided (gait grade 3)",
+   "description": "ยืนหรือเดินเองไม่ได้ (gait grade 3)",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_GAIT_SEVERE"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-identifier",
+      "expression": "RF_GAIT_SEVERE",
+      "description": "gait_grade = 3"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_HINTS_CENTRAL",
+   "title": "Central HINTS-plus pattern (normal head impulse, direction-changing/vertical nystagmus, skew, or new hearing loss)",
+   "description": "ผลตรวจ HINTS-plus เข้าได้กับสาเหตุจากสมอง",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_HINTS_CENTRAL"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-identifier",
+      "expression": "RF_HINTS_CENTRAL",
+      "description": "syndrome = S_AVS and (head impulse normal with nystagmus, or direction-changing/vertical nystagmus, or skew present, or new hearing loss on finger rub)"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_ATYPICAL_POSITIONAL",
+   "title": "Atypical positional nystagmus — central positional vertigo must be excluded",
+   "description": "ตากระตุกจากการเปลี่ยนท่าแบบไม่ตรงลักษณะ BPPV ต้องแยกโรคสมอง",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_ATYPICAL_POSITIONAL"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-identifier",
+      "expression": "RF_ATYPICAL_POSITIONAL",
+      "description": "syndrome = T_EVS and Dix-Hallpike or supine roll = positive_atypical"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_TIA_CONCERN",
+   "title": "Spontaneous episodic vertigo with vascular risk — possible posterior-circulation TIA",
+   "description": "เวียนศีรษะเป็นพัก ๆ ร่วมกับมีปัจจัยเสี่ยงหลอดเลือด อาจเป็นสมองขาดเลือดชั่วคราว",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_TIA_CONCERN"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/plain",
+      "expression": "syndrome = S_EVS and vascular risk (age >= 60 with risk factor, or AF, or prior stroke/TIA)"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_DISSECTION_CONCERN",
+   "title": "Acute vertigo after head/neck trauma with neck pain — vertebral dissection concern",
+   "description": "เวียนศีรษะหลังกระทบกระเทือนศีรษะ/คอร่วมกับปวดคอ สงสัยหลอดเลือดแดงฉีกขาด",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_DISSECTION_CONCERN"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/plain",
+      "expression": "syndrome = T_AVS and recent head trauma and neck pain"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_AVS_HOME",
+   "title": "Continuous acute vertigo cannot be safely assessed at home",
+   "description": "เวียนศีรษะต่อเนื่องเฉียบพลัน ไม่ควรประเมินเองที่บ้าน",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_AVS_HOME"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/plain",
+      "expression": "mode = patient and syndrome in (S_AVS, T_AVS)"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_AVS_INCOMPLETE_EXAM",
+   "title": "Acute vestibular syndrome without a complete targeted exam — central cause not excluded",
+   "description": "กลุ่มอาการเวียนศีรษะเฉียบพลันที่ยังตรวจเฉพาะจุดไม่ครบ ยังแยกสาเหตุจากสมองไม่ได้",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_AVS_INCOMPLETE_EXAM"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-identifier",
+      "expression": "RF_AVS_INCOMPLETE_EXAM",
+      "description": "syndrome = S_AVS and any HINTS-plus component not done"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "RF_AVS_NO_NYSTAGMUS_GAIT",
+   "title": "Acute vertigo without nystagmus and moderate-severe gait instability",
+   "description": "เวียนศีรษะเฉียบพลันไม่มีตากระตุกแต่เดินเซปานกลางถึงรุนแรง",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "RF_AVS_NO_NYSTAGMUS_GAIT"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-identifier",
+      "expression": "RF_AVS_NO_NYSTAGMUS_GAIT",
+      "description": "syndrome = S_AVS and nystagmus absent and gait_grade >= 2 (or not done)"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ML_CENTRAL_NOT_EXCLUDED",
+   "title": "Model cannot exclude a dangerous central cause at the certified false-negative bound",
+   "description": "แบบจำลองยังไม่สามารถตัดสาเหตุอันตรายจากสมองได้ตามเกณฑ์ความปลอดภัย",
+   "code": [
+    {
+     "coding": [
+      {
+       "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd-reason",
+       "code": "ML_CENTRAL_NOT_EXCLUDED"
+      }
+     ]
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/plain",
+      "expression": "selective gate: p_dangerous >= tau; escalation level per ADR-004 (never lowers)"
+     }
+    }
+   ],
+   "priority": "stat",
+   "type": {
+    "coding": [
+     {
+      "system": "http://terminology.hl7.org/CodeSystem/action-type",
+      "code": "create"
+     }
+    ]
+   },
+   "dynamicValue": [
+    {
+     "path": "prediction.qualitativeRisk",
+     "expression": {
+      "language": "text/plain",
+      "expression": "URGENT"
+     }
+    }
+   ]
+  },
+  {
+   "id": "TARGETED_EXAM_S_AVS",
+   "title": "Targeted exam for S_AVS",
+   "description": "HINTS: head impulse, nystagmus type, test of skew (trained clinician); Finger rub hearing test; Gait grade 0-3 (if no nystagmus); Focal neurological exam",
+   "documentation": [
+    {
+     "type": "documentation",
+     "display": "Use HINTS when trained, in patients with nystagmus (rec 2); add finger rub (rec 3)"
+    },
+    {
+     "type": "documentation",
+     "display": "Without nystagmus, use severity of gait unsteadiness (rec 4)"
+    },
+    {
+     "type": "documentation",
+     "display": "Do not use CT to exclude stroke (rec 5); MRI as confirmatory test if central/equivocal HINTS (rec 6-7)"
+    },
+    {
+     "type": "documentation",
+     "display": "If vestibular neuritis: consider short-course steroids (rec 14)"
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-expression",
+      "expression": "\"Syndrome\" = 'S_AVS'"
+     }
+    }
+   ],
+   "priority": "routine"
+  },
+  {
+   "id": "TARGETED_EXAM_T_AVS",
+   "title": "Targeted exam for T_AVS",
+   "description": "Exposure/trauma history and toxicology as indicated; Neck pain / dissection screen; Focal neurological exam",
+   "documentation": [
+    {
+     "type": "documentation",
+     "display": "Assess exposure (drug/toxin) or trauma; imaging guided by trauma/dissection concern"
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-expression",
+      "expression": "\"Syndrome\" = 'T_AVS'"
+     }
+    }
+   ],
+   "priority": "routine"
+  },
+  {
+   "id": "TARGETED_EXAM_T_EVS",
+   "title": "Targeted exam for T_EVS",
+   "description": "Dix-Hallpike test; Supine roll test; Orthostatic vital signs",
+   "documentation": [
+    {
+     "type": "documentation",
+     "display": "Dix-Hallpike to diagnose posterior-canal BPPV (rec 11)"
+    },
+    {
+     "type": "documentation",
+     "display": "Do not use CT; no routine MRI unless atypical (rec 12-13)"
+    },
+    {
+     "type": "documentation",
+     "display": "Treat posterior-canal BPPV with the Epley manoeuvre (rec 15)"
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-expression",
+      "expression": "\"Syndrome\" = 'T_EVS'"
+     }
+    }
+   ],
+   "priority": "routine"
+  },
+  {
+   "id": "TARGETED_EXAM_S_EVS",
+   "title": "Targeted exam for S_EVS",
+   "description": "Symptoms/signs of cerebral ischaemia; Vascular risk factors; ECG / rhythm; Audiometry if ear symptoms",
+   "documentation": [
+    {
+     "type": "documentation",
+     "display": "Search for symptoms/signs of cerebral ischaemia (rec 8)"
+    },
+    {
+     "type": "documentation",
+     "display": "Do not use CT (rec 9)"
+    },
+    {
+     "type": "documentation",
+     "display": "CTA or MRA if concern for TIA (rec 10)"
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-expression",
+      "expression": "\"Syndrome\" = 'S_EVS'"
+     }
+    }
+   ],
+   "priority": "routine"
+  },
+  {
+   "id": "TARGETED_EXAM_CHRONIC",
+   "title": "Targeted exam for CHRONIC",
+   "description": "Full vestibular work-up in specialist clinic; DHI; Screen for PPPD / anxiety",
+   "documentation": [
+    {
+     "type": "documentation",
+     "display": "Outside GRACE-3 scope (acute < 2 weeks); refer to specialist vestibular clinic"
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-expression",
+      "expression": "\"Syndrome\" = 'CHRONIC'"
+     }
+    }
+   ],
+   "priority": "routine"
+  },
+  {
+   "id": "TARGETED_EXAM_UNDETERMINED",
+   "title": "Targeted exam for UNDETERMINED",
+   "description": "Clarify timing and triggers (TiTrATE history)",
+   "documentation": [
+    {
+     "type": "documentation",
+     "display": "Re-take TiTrATE history: timing (onset, duration, episodic vs continuous) and triggers"
+    }
+   ],
+   "condition": [
+    {
+     "kind": "applicability",
+     "expression": {
+      "language": "text/cql-expression",
+      "expression": "\"Syndrome\" = 'UNDETERMINED'"
+     }
+    }
+   ],
+   "priority": "routine"
+  }
+ ],
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>Triage-TiTrATE rule set (DRAFT): 19 actions — red flags, TiTrATE syndromes and GRACE-3 targeted exams.</p></div>"
+ }
+}

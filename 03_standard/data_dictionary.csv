@@ -1,0 +1,89 @@
+﻿variable,block,type,allowed_values_or_range,required,block_required,definition,fhir_target
+schema_version,(root),const,0.1.0,yes,,,
+case_id,(root),string,,yes,,Pseudonymous; never an HN/CID,
+provenance.source,provenance,code,ed|ent_opd|neuro_opd|primary_care|patient_app|synthetic,yes,yes,,Encounter
+provenance.site_code,provenance,string|null,,no,yes,,Encounter
+provenance.recorder_role,provenance,code,ed_physician|ent|neurologist|family_doctor|nurse|patient_self|generator|null,no,yes,,Encounter
+provenance.synthetic,provenance,boolean,,yes,yes,,Encounter
+provenance.consent_basis,provenance,code,ec_waiver|informed_consent|anonymous_selfcheck|not_applicable_synthetic,yes,yes,,Encounter
+provenance.deidentified,provenance,boolean,,yes,yes,,Encounter
+provenance.generator_seed,provenance,integer|null,,no,yes,,Encounter
+demographics.age_years,demographics,integer,18..90,yes,yes,Adults only (TiTrATE/GRACE-3 scope); ages >90 capped at 90,Patient
+demographics.sex,demographics,code,female|male|other|unknown,yes,yes,,Patient
+history.hypertension,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+history.diabetes,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+history.dyslipidemia,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+history.atrial_fibrillation,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+history.prior_stroke_tia,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+history.smoking,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+history.migraine_history,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+history.prior_similar_episodes,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+history.recent_viral_illness,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+history.new_medication_or_toxin,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+history.head_trauma_recent,history,boolean|null,,no,no,true / false / null (not recorded),Condition
+timing.onset,timing,code,sudden|gradual|unknown|null,no,yes,,Observation
+timing.pattern,timing,code,episodic|continuous|unknown,yes,yes,,Observation
+timing.episode_duration,timing,code,lt_1min|1min_to_1h|1h_to_24h|gt_24h|unknown|null,no,yes,,Observation
+timing.symptom_days,timing,number|null,0..3650,no,yes,,Observation
+timing.episodes_count,timing,integer|null,0..,no,yes,,Observation
+triggers.positional_lying_rolling,triggers,boolean|null,,no,yes,true / false / null (not recorded),Observation
+triggers.standing_up,triggers,boolean|null,,no,yes,true / false / null (not recorded),Observation
+triggers.head_movement,triggers,boolean|null,,no,yes,true / false / null (not recorded),Observation
+triggers.post_exposure,triggers,boolean|null,,no,yes,true / false / null (not recorded),Observation
+triggers.loud_sound_or_pressure,triggers,boolean|null,,no,yes,true / false / null (not recorded),Observation
+triggers.spontaneous,triggers,boolean|null,,no,yes,true / false / null (not recorded),Observation
+descriptors.spinning,descriptors,boolean|null,,no,no,true / false / null (not recorded),Observation
+descriptors.lightheaded_presyncope,descriptors,boolean|null,,no,no,true / false / null (not recorded),Observation
+descriptors.unsteadiness,descriptors,boolean|null,,no,no,true / false / null (not recorded),Observation
+descriptors.nonspecific,descriptors,boolean|null,,no,no,true / false / null (not recorded),Observation
+associated.nausea_vomiting,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.hearing_loss,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.tinnitus,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.aural_fullness,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.headache,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.photophobia_phonophobia,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.severe_sudden_headache,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.neck_pain,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.diplopia,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.dysarthria,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.dysphagia,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.limb_weakness_numbness,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.facial_weakness,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.ataxia_limb,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.syncope,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.chest_pain_palpitations,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+associated.anxiety_avoidance,associated,boolean|null,,no,yes,true / false / null (not recorded),Observation
+vitals.sbp,vitals,number|null,40..300,no,no,,Observation
+vitals.dbp,vitals,number|null,20..200,no,no,,Observation
+vitals.hr,vitals,number|null,20..250,no,no,,Observation
+vitals.spo2,vitals,number|null,50..100,no,no,,Observation
+vitals.temp_c,vitals,number|null,30..43,no,no,,Observation
+vitals.orthostatic_sbp_drop,vitals,number|null,-60..120,no,no,,Observation
+bedside_exam.spontaneous_nystagmus,bedside_exam,code,absent|unidirectional_horizontal|direction_changing|vertical_or_torsional|not_done|null,no,no,,Observation
+bedside_exam.head_impulse,bedside_exam,code,abnormal_unilateral|normal|not_done|null,no,no,abnormal = corrective saccade (peripheral sign); normal in AVS with nystagmus = central sign,Observation
+bedside_exam.skew,bedside_exam,code,absent|present|not_done|null,no,no,,Observation
+bedside_exam.finger_rub_new_loss,bedside_exam,code,no|yes|not_done|null,no,no,,Observation
+bedside_exam.gait_grade,bedside_exam,integer|null,0..3,no,no,"0 normal, 1 mild, 2 moderate, 3 cannot walk/stand unaided",Observation
+bedside_exam.dix_hallpike,bedside_exam,code,negative|positive_typical|positive_atypical|not_done|null,no,no,,Observation
+bedside_exam.supine_roll,bedside_exam,code,negative|positive_typical|positive_atypical|not_done|null,no,no,,Observation
+bedside_exam.focal_neuro_deficit,bedside_exam,boolean|null,,no,no,true / false / null (not recorded),Observation
+bedside_exam.romberg,bedside_exam,code,normal|abnormal|not_done|null,no,no,,Observation
+ancillary_tests.vhit_gain_affected,ancillary_tests,number|null,0..2,no,no,,Observation / DiagnosticReport
+ancillary_tests.caloric_canal_paresis_pct,ancillary_tests,number|null,0..100,no,no,,Observation / DiagnosticReport
+ancillary_tests.audiometry_low_freq_snhl,ancillary_tests,boolean|null,,no,no,true / false / null (not recorded),Observation / DiagnosticReport
+ancillary_tests.vemp_abnormal,ancillary_tests,boolean|null,,no,no,true / false / null (not recorded),Observation / DiagnosticReport
+ancillary_tests.ecg_abnormal,ancillary_tests,boolean|null,,no,no,true / false / null (not recorded),Observation / DiagnosticReport
+ancillary_tests.glucose_mg_dl,ancillary_tests,number|null,10..1500,no,no,,Observation / DiagnosticReport
+imaging.ct_head,imaging,code,not_done|normal|abnormal|null,no,no,,ImagingStudy + DiagnosticReport
+imaging.mri_dwi,imaging,code,not_done|negative|positive_posterior|positive_other|null,no,no,,ImagingStudy + DiagnosticReport
+imaging.cta_mra,imaging,code,not_done|normal|abnormal|null,no,no,,ImagingStudy + DiagnosticReport
+proms.dhi_total,proms,integer|null,0..100,no,no,,QuestionnaireResponse
+proms.dhi_physical,proms,integer|null,0..28,no,no,,QuestionnaireResponse
+proms.dhi_emotional,proms,integer|null,0..36,no,no,,QuestionnaireResponse
+proms.dhi_functional,proms,integer|null,0..36,no,no,,QuestionnaireResponse
+outcome.final_diagnosis,outcome,code,BPPV|VESTIBULAR_NEURITIS|MENIERE|VESTIBULAR_MIGRAINE|POSTERIOR_STROKE_TIA|CENTRAL_OTHER|ORTHOSTATIC_CARDIO|FUNCTIONAL_PPPD|null,no,no,,Condition
+outcome.icd10,outcome,string|null,,no,no,,Condition
+outcome.confirmation,outcome,code,clinical|imaging|follow_up|consensus|synthetic_ground_truth|null,no,no,,Condition
+outcome.adjudicated_by,outcome,code,ent|neurologist|ed|consensus_panel|generator|null,no,no,,Condition
+outcome.follow_up_days,outcome,integer|null,0..,no,no,,Condition
+outcome.stroke_within_30d,outcome,boolean|null,,no,no,true / false / null (not recorded),Condition

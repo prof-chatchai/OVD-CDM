@@ -1,0 +1,23 @@
+ovd_block,ovd_field_pattern,fhir_resource,fhir_element,coding_system,code_status,note
+provenance,*,Provenance,agent.role / entity,local,local,synthetic flag in Provenance.extension (ovd-synthetic)
+provenance,source,Encounter,class / serviceType,HL7 v3 ActCode (EMER / AMB),standard,ed->EMER; *_opd->AMB; patient_app->VR (virtual)
+demographics,age_years,Patient,extension (age-at-encounter),local,local,no birthDate stored (privacy)
+demographics,sex,Patient,gender,FHIR administrative-gender,standard,
+history,*,Condition,code + category=problem-list-item,ICD-10 / SNOMED CT,SNOMED pending HITL2,
+timing,*,Observation,component[] (code=ovd-timing-*),local CodeSystem ovd,local,LOINC candidate review pending
+triggers,*,Observation,component[] (code=ovd-trigger-*),local CodeSystem ovd,local,
+descriptors,*,Observation,valueCodeableConcept,local CodeSystem ovd,local,
+associated,*,Observation,code (symptom) + valueBoolean,SNOMED CT findings,pending HITL2,
+vitals,sbp/dbp,Observation,component (blood pressure panel),LOINC 85354-9 / 8480-6 / 8462-4,verify,vital-signs profile
+vitals,hr,Observation,valueQuantity,LOINC 8867-4,verify,
+vitals,spo2,Observation,valueQuantity,LOINC 59408-5,verify,
+vitals,temp_c,Observation,valueQuantity,LOINC 8310-5,verify,
+bedside_exam,*,Observation,category=exam; code=ovd-exam-*,local CodeSystem ovd,local,HINTS/finger rub/gait grade have no stable international codes
+ancillary_tests,*,Observation / DiagnosticReport,valueQuantity / valueBoolean,LOINC where exists,pending HITL2,
+imaging,*,ImagingStudy + DiagnosticReport,conclusionCode,local CodeSystem ovd,local,
+proms,dhi_*,QuestionnaireResponse,item[].answer,local Questionnaire ovd-dhi,local,DHI licence/permission to check for Thai version
+outcome,final_diagnosis,Condition,code + category=encounter-diagnosis + verificationStatus,ICD-10 (+ local ovd-label),standard (ICD-10),
+outcome,confirmation,Condition,evidence.detail / verificationStatus,local,local,
+derived,titrate_syndrome,Observation,code=ovd-titrate-syndrome,local CodeSystem ovd,local,produced by Triage-TiTrATE engine
+derived,disposition,RiskAssessment,prediction.qualitativeRisk + basis,local,local,URGENT / NON_URGENT / OBSERVE
+derived,model_prediction,RiskAssessment,prediction.probabilityDecimal + method,local,local,carries model version

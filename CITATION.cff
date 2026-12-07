@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use OVD-CDM, please cite it as below."
+title: "OVD-CDM: Open Vertigo Dataset Common Data Model"
+version: 0.1.0
+date-released: 2026-12-08
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/prof-chatchai/OVD-CDM"
+authors:
+  - family-names: Tritham
+    given-names: Chatchai
+    orcid: "https://orcid.org/0000-0001-7899-228X"
+    affiliation: "Naresuan University"
+  - family-names: Snae Namahoot
+    given-names: Chakkrit
+    orcid: "https://orcid.org/0000-0003-4660-4590"
+    affiliation: "Naresuan University"

@@ -1,0 +1,5802 @@
+[
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000001",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 37,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": null,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": true,
+   "new_medication_or_toxin": true,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "lt_1min",
+   "symptom_days": 8.1,
+   "episodes_count": 19
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": null
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": true,
+   "tinnitus": false,
+   "aural_fullness": null,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": true
+  },
+  "vitals": {
+   "sbp": 113,
+   "dbp": 63,
+   "hr": 84,
+   "spo2": 98,
+   "temp_c": 37.2,
+   "orthostatic_sbp_drop": -1
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "positive_typical",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 1.07,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 81
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 12,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "BPPV",
+   "icd10": "H81.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000002",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 73,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": true
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 2.1,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": true,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": null,
+   "hearing_loss": null,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": true,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 150,
+   "dbp": 98,
+   "hr": 78,
+   "spo2": 96,
+   "temp_c": 36.9,
+   "orthostatic_sbp_drop": 10
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "direction_changing",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 3,
+   "dix_hallpike": "not_done",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": true,
+   "romberg": "abnormal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 95
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "positive_posterior",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 36,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "POSTERIOR_STROKE_TIA",
+   "icd10": "I63.9",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": true
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000003",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 40,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": null,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 84.6,
+   "episodes_count": 36
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": true,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": null,
+   "severe_sudden_headache": false,
+   "neck_pain": null,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": null,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 141,
+   "dbp": 80,
+   "hr": 63,
+   "spo2": 96,
+   "temp_c": 37.1,
+   "orthostatic_sbp_drop": -1
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "not_done",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "positive_typical",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 88
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 32,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_MIGRAINE",
+   "icd10": "G43.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000004",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 32,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 32.2,
+   "episodes_count": 35
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": null,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": true,
+   "aural_fullness": true,
+   "headache": false,
+   "photophobia_phonophobia": null,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": null,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 134,
+   "dbp": 87,
+   "hr": 88,
+   "spo2": 96,
+   "temp_c": 36.8,
+   "orthostatic_sbp_drop": 0
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 0,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.96,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": true,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 139
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 40,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "MENIERE",
+   "icd10": "H81.0",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000005",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 43,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": null,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": true,
+   "new_medication_or_toxin": true,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 1.7,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": true
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": true,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": null,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": null,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 147,
+   "dbp": 95,
+   "hr": 84,
+   "spo2": 99,
+   "temp_c": 36.8,
+   "orthostatic_sbp_drop": 13
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "abnormal_unilateral",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 2,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": true,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 106
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 48,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_NEURITIS",
+   "icd10": "H81.2",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000006",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 52,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": true,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": true,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "lt_1min",
+   "symptom_days": 11.9,
+   "episodes_count": 30
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": true,
+   "head_movement": false,
+   "post_exposure": true,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": true,
+   "unsteadiness": null,
+   "nonspecific": true
+  },
+  "associated": {
+   "nausea_vomiting": null,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": null,
+   "headache": false,
+   "photophobia_phonophobia": null,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": null,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 123,
+   "dbp": 78,
+   "hr": 73,
+   "spo2": 98,
+   "temp_c": 37.0,
+   "orthostatic_sbp_drop": 20
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "not_done",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 124
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 36,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "ORTHOSTATIC_CARDIO",
+   "icd10": "I95.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000007",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 58,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": true,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": true,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": true,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 618.3,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": null,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": null,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 133,
+   "dbp": 76,
+   "hr": 54,
+   "spo2": 96,
+   "temp_c": 36.8,
+   "orthostatic_sbp_drop": 8
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 0,
+   "dix_hallpike": "not_done",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.98,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 78
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 52,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "FUNCTIONAL_PPPD",
+   "icd10": "F45.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000008",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 50,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": null,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": true,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "lt_1min",
+   "symptom_days": 3.5,
+   "episodes_count": 10
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 166,
+   "dbp": 102,
+   "hr": 78,
+   "spo2": 97,
+   "temp_c": 36.6,
+   "orthostatic_sbp_drop": 9
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "not_done",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "positive_typical",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 159
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 38,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "BPPV",
+   "icd10": "H81.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000009",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 58,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": true,
+   "diabetes": true,
+   "dyslipidemia": true,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": null,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 4.5,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": true,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": null,
+   "unsteadiness": true,
+   "nonspecific": true
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": null,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": null,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 126,
+   "dbp": 76,
+   "hr": 85,
+   "spo2": 97,
+   "temp_c": 37.3,
+   "orthostatic_sbp_drop": 0
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "not_done",
+   "skew": "present",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 1.23,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": true,
+   "glucose_mg_dl": 151
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "positive_posterior",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 46,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "POSTERIOR_STROKE_TIA",
+   "icd10": "I63.9",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": true
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000010",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 31,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": null,
+   "dyslipidemia": null,
+   "atrial_fibrillation": true,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": true,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 5.4,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": null,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": true,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": null,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 106,
+   "dbp": 64,
+   "hr": 81,
+   "spo2": 97,
+   "temp_c": 36.6,
+   "orthostatic_sbp_drop": -4
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "not_done",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 2,
+   "dix_hallpike": "not_done",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 118
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 10,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_NEURITIS",
+   "icd10": "H81.2",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000011",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 48,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": true,
+   "diabetes": true,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": null,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": null,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 292.9,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": null
+  },
+  "vitals": {
+   "sbp": 110,
+   "dbp": 66,
+   "hr": 97,
+   "spo2": 99,
+   "temp_c": 36.9,
+   "orthostatic_sbp_drop": 6
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 0,
+   "dix_hallpike": "negative",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 89
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 62,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "FUNCTIONAL_PPPD",
+   "icd10": "F45.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000012",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 65,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": true,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": true,
+   "migraine_history": true,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 173.3,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": true,
+   "aural_fullness": false,
+   "headache": true,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": null,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 150,
+   "dbp": 89,
+   "hr": 71,
+   "spo2": 97,
+   "temp_c": 37.3,
+   "orthostatic_sbp_drop": 7
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "not_done",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 1.12,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": true,
+   "glucose_mg_dl": 164
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 62,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "FUNCTIONAL_PPPD",
+   "icd10": "F45.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000013",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 60,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": true,
+   "diabetes": false,
+   "dyslipidemia": true,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": true,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": null
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 4.2,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": true,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": true,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": null,
+   "diplopia": true,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": null,
+   "anxiety_avoidance": true
+  },
+  "vitals": {
+   "sbp": 150,
+   "dbp": 73,
+   "hr": 70,
+   "spo2": 97,
+   "temp_c": 37.1,
+   "orthostatic_sbp_drop": 9
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "abnormal_unilateral",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 138
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "positive_posterior",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 52,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "POSTERIOR_STROKE_TIA",
+   "icd10": "I63.9",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": true
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000014",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 77,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": true,
+   "dyslipidemia": null,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": true,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "lt_1min",
+   "symptom_days": 8.0,
+   "episodes_count": 10
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": true,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": null,
+   "hearing_loss": false,
+   "tinnitus": null,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": null,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": null,
+   "facial_weakness": false,
+   "ataxia_limb": null,
+   "syncope": null,
+   "chest_pain_palpitations": null,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 108,
+   "dbp": 64,
+   "hr": 91,
+   "spo2": 99,
+   "temp_c": 37.0,
+   "orthostatic_sbp_drop": 31
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "normal",
+   "skew": "not_done",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": true,
+   "glucose_mg_dl": 133
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 46,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "ORTHOSTATIC_CARDIO",
+   "icd10": "I95.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000015",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 19,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": null,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": true,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 169.8,
+   "episodes_count": 25
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": null,
+   "photophobia_phonophobia": true,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": null
+  },
+  "vitals": {
+   "sbp": 129,
+   "dbp": 72,
+   "hr": 83,
+   "spo2": 96,
+   "temp_c": 37.0,
+   "orthostatic_sbp_drop": 5
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 97
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 60,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_MIGRAINE",
+   "icd10": "G43.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000016",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 62,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": null,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 28.4,
+   "episodes_count": 23
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": true,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": true,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": true,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": null
+  },
+  "vitals": {
+   "sbp": 154,
+   "dbp": 99,
+   "hr": 90,
+   "spo2": 100,
+   "temp_c": 36.6,
+   "orthostatic_sbp_drop": 40
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "normal",
+   "skew": "not_done",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 1.03,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 130
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 18,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "ORTHOSTATIC_CARDIO",
+   "icd10": "I95.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000017",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 36,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": null,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 30.1,
+   "episodes_count": 22
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": true,
+   "tinnitus": true,
+   "aural_fullness": false,
+   "headache": null,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": true
+  },
+  "vitals": {
+   "sbp": 116,
+   "dbp": 70,
+   "hr": 65,
+   "spo2": 98,
+   "temp_c": 36.8,
+   "orthostatic_sbp_drop": 3
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "not_done",
+   "skew": "absent",
+   "finger_rub_new_loss": "yes",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 141
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 54,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "MENIERE",
+   "icd10": "H81.0",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000018",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 41,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": true,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": null,
+   "recent_viral_illness": true,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 5.8,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": true
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": null,
+   "severe_sudden_headache": null,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": null,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": null,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 153,
+   "dbp": 92,
+   "hr": 81,
+   "spo2": 97,
+   "temp_c": 36.8,
+   "orthostatic_sbp_drop": 2
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "abnormal_unilateral",
+   "skew": "absent",
+   "finger_rub_new_loss": "yes",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 120
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 56,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_NEURITIS",
+   "icd10": "H81.2",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000019",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 49,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": true,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": null,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": null
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 2.3,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": true,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": null,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": null,
+   "limb_weakness_numbness": null,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 169,
+   "dbp": 98,
+   "hr": 53,
+   "spo2": 97,
+   "temp_c": 36.8,
+   "orthostatic_sbp_drop": 1
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.44,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 92
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 62,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_NEURITIS",
+   "icd10": "H81.2",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000020",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 60,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": true,
+   "diabetes": true,
+   "dyslipidemia": null,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": null,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 14.9,
+   "episodes_count": 4
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": true,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": true,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": null,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": null,
+   "photophobia_phonophobia": true,
+   "severe_sudden_headache": null,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": null
+  },
+  "vitals": {
+   "sbp": 164,
+   "dbp": 99,
+   "hr": 82,
+   "spo2": 97,
+   "temp_c": 36.7,
+   "orthostatic_sbp_drop": 5
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "positive_typical",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 1.0,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 120
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 56,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "BPPV",
+   "icd10": "H81.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000021",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 32,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": true,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 13.5,
+   "episodes_count": 36
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": null,
+   "tinnitus": false,
+   "aural_fullness": null,
+   "headache": null,
+   "photophobia_phonophobia": true,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": true
+  },
+  "vitals": {
+   "sbp": 85,
+   "dbp": 49,
+   "hr": 71,
+   "spo2": 99,
+   "temp_c": 36.9,
+   "orthostatic_sbp_drop": 9
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "not_done",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.84,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 146
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 34,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_MIGRAINE",
+   "icd10": "G43.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000022",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 53,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": null,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 92.0,
+   "episodes_count": 24
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": null,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": true,
+   "tinnitus": true,
+   "aural_fullness": null,
+   "headache": null,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 120,
+   "dbp": 71,
+   "hr": 78,
+   "spo2": 96,
+   "temp_c": 36.7,
+   "orthostatic_sbp_drop": 1
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.93,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 136
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 60,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "MENIERE",
+   "icd10": "H81.0",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000023",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 78,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": true,
+   "diabetes": true,
+   "dyslipidemia": true,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": true,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 3.4,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": true,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": true,
+   "unsteadiness": true,
+   "nonspecific": true
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": null,
+   "headache": true,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": true,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 161,
+   "dbp": 102,
+   "hr": 75,
+   "spo2": 98,
+   "temp_c": 36.8,
+   "orthostatic_sbp_drop": 1
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 3,
+   "dix_hallpike": "negative",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "abnormal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 124
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "positive_posterior",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 32,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "POSTERIOR_STROKE_TIA",
+   "icd10": "I63.9",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": true
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000024",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 54,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": true,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": null,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": null,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": true
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "lt_1min",
+   "symptom_days": 9.7,
+   "episodes_count": 34
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": true,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": null,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": null,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": null,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 144,
+   "dbp": 87,
+   "hr": 71,
+   "spo2": 97,
+   "temp_c": 37.7,
+   "orthostatic_sbp_drop": 0
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "not_done",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "not_done",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 1.03,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 114
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 46,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "BPPV",
+   "icd10": "H81.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000025",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 46,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 98.2,
+   "episodes_count": 22
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": null,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": true,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": null,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 128,
+   "dbp": 81,
+   "hr": 64,
+   "spo2": 97,
+   "temp_c": 37.0,
+   "orthostatic_sbp_drop": 7
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "normal",
+   "skew": "not_done",
+   "finger_rub_new_loss": "yes",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 118
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 58,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "MENIERE",
+   "icd10": "H81.0",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000026",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 55,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": null,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": true,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 1.6,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": true
+  },
+  "associated": {
+   "nausea_vomiting": null,
+   "hearing_loss": false,
+   "tinnitus": null,
+   "aural_fullness": false,
+   "headache": true,
+   "photophobia_phonophobia": true,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": null,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": null,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 119,
+   "dbp": 62,
+   "hr": 89,
+   "spo2": 96,
+   "temp_c": 36.9,
+   "orthostatic_sbp_drop": -2
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "abnormal_unilateral",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "not_done",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.45,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 168
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 38,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_NEURITIS",
+   "icd10": "H81.2",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000027",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 49,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": true,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 18.4,
+   "episodes_count": 36
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": true,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 155,
+   "dbp": 95,
+   "hr": 76,
+   "spo2": 99,
+   "temp_c": 36.7,
+   "orthostatic_sbp_drop": -2
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "not_done",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "positive_typical",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 101
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 28,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "BPPV",
+   "icd10": "H81.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000028",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 74,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": true,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": null,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 11.5,
+   "episodes_count": 11
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": null,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": null,
+   "tinnitus": true,
+   "aural_fullness": false,
+   "headache": null,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": null,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 146,
+   "dbp": 93,
+   "hr": 75,
+   "spo2": 98,
+   "temp_c": 36.9,
+   "orthostatic_sbp_drop": 8
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "not_done",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 122
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 6,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "POSTERIOR_STROKE_TIA",
+   "icd10": "I63.9",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000029",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 58,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": null,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 55.6,
+   "episodes_count": 24
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": true,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": null,
+   "lightheaded_presyncope": false,
+   "unsteadiness": null,
+   "nonspecific": true
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": true,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": null
+  },
+  "vitals": {
+   "sbp": 108,
+   "dbp": 63,
+   "hr": 77,
+   "spo2": 99,
+   "temp_c": 37.1,
+   "orthostatic_sbp_drop": 5
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 1,
+   "dix_hallpike": "not_done",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.94,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": true,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 133
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 42,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "MENIERE",
+   "icd10": "H81.0",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000030",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 23,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": null,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": null
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 2.2,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": true,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": true
+  },
+  "vitals": {
+   "sbp": 85,
+   "dbp": 59,
+   "hr": 90,
+   "spo2": 97,
+   "temp_c": 36.9,
+   "orthostatic_sbp_drop": 9
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.55,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 113
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 52,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_NEURITIS",
+   "icd10": "H81.2",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000031",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 69,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "lt_1min",
+   "symptom_days": 2.8,
+   "episodes_count": 22
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": null,
+   "nonspecific": true
+  },
+  "associated": {
+   "nausea_vomiting": null,
+   "hearing_loss": false,
+   "tinnitus": true,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": null,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": null,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": true
+  },
+  "vitals": {
+   "sbp": 157,
+   "dbp": 93,
+   "hr": 69,
+   "spo2": 97,
+   "temp_c": 36.6,
+   "orthostatic_sbp_drop": 9
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "not_done",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "not_done",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 124
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 24,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "BPPV",
+   "icd10": "H81.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000032",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 79,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": true,
+   "dyslipidemia": true,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": null,
+   "smoking": true,
+   "migraine_history": null,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": null,
+   "new_medication_or_toxin": true,
+   "head_trauma_recent": null
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 1.6,
+   "episodes_count": 8
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": true,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": null,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": true,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": null,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 117,
+   "dbp": 64,
+   "hr": 64,
+   "spo2": 97,
+   "temp_c": 36.7,
+   "orthostatic_sbp_drop": 11
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "not_done",
+   "skew": "not_done",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 177
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 12,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "ORTHOSTATIC_CARDIO",
+   "icd10": "I95.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000033",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 69,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": null,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 3.6,
+   "episodes_count": 1
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": true,
+   "head_movement": true,
+   "post_exposure": true,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": true,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": null,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": true
+  },
+  "vitals": {
+   "sbp": 138,
+   "dbp": 93,
+   "hr": 74,
+   "spo2": 95,
+   "temp_c": 37.2,
+   "orthostatic_sbp_drop": 25
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "not_done",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": true,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.92,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 107
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 22,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "ORTHOSTATIC_CARDIO",
+   "icd10": "I95.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000034",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 51,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": null,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": null,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": true
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 5.3,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": true,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": null,
+   "nonspecific": null
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": null,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": true
+  },
+  "vitals": {
+   "sbp": 191,
+   "dbp": 117,
+   "hr": 73,
+   "spo2": 100,
+   "temp_c": 36.8,
+   "orthostatic_sbp_drop": 2
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "direction_changing",
+   "head_impulse": "normal",
+   "skew": "present",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 3,
+   "dix_hallpike": "negative",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "abnormal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 1.05,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 95
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "positive_posterior",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 24,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "POSTERIOR_STROKE_TIA",
+   "icd10": "I63.9",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": true
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000035",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 42,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": null,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 1.4,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": null,
+   "headache": false,
+   "photophobia_phonophobia": null,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 124,
+   "dbp": 72,
+   "hr": 55,
+   "spo2": 98,
+   "temp_c": 36.9,
+   "orthostatic_sbp_drop": 11
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "abnormal_unilateral",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 2,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "abnormal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 112
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 30,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_NEURITIS",
+   "icd10": "H81.2",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000036",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 58,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 108.0,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": null
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": null,
+   "aural_fullness": false,
+   "headache": null,
+   "photophobia_phonophobia": true,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": true,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": null,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": true
+  },
+  "vitals": {
+   "sbp": 125,
+   "dbp": 67,
+   "hr": 95,
+   "spo2": 97,
+   "temp_c": 36.6,
+   "orthostatic_sbp_drop": -2
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": true,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 138
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 60,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "FUNCTIONAL_PPPD",
+   "icd10": "F45.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000037",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 41,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": null,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": null,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 93.7,
+   "episodes_count": 29
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": true,
+   "severe_sudden_headache": false,
+   "neck_pain": true,
+   "diplopia": null,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": null
+  },
+  "vitals": {
+   "sbp": 151,
+   "dbp": 91,
+   "hr": 68,
+   "spo2": 98,
+   "temp_c": 37.3,
+   "orthostatic_sbp_drop": 8
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "not_done",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 1,
+   "dix_hallpike": "negative",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 103
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 24,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_MIGRAINE",
+   "icd10": "G43.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000038",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 48,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": true,
+   "diabetes": null,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": null,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 81.4,
+   "episodes_count": 11
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": null,
+   "lightheaded_presyncope": null,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": true,
+   "tinnitus": true,
+   "aural_fullness": true,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 131,
+   "dbp": 81,
+   "hr": 94,
+   "spo2": 97,
+   "temp_c": 36.8,
+   "orthostatic_sbp_drop": 5
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "positive_typical",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 1.03,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 108
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 44,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "MENIERE",
+   "icd10": "H81.0",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000039",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 53,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": true,
+   "diabetes": false,
+   "dyslipidemia": true,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": null,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 202.8,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": true,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": true
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": null,
+   "aural_fullness": true,
+   "headache": false,
+   "photophobia_phonophobia": true,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": null,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": true
+  },
+  "vitals": {
+   "sbp": 173,
+   "dbp": 106,
+   "hr": 74,
+   "spo2": 98,
+   "temp_c": 36.4,
+   "orthostatic_sbp_drop": -3
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "not_done",
+   "skew": "not_done",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 1.06,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 87
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 82,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "FUNCTIONAL_PPPD",
+   "icd10": "F45.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000040",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 39,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": true,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 3.2,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": true,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": null
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": null,
+   "tinnitus": false,
+   "aural_fullness": true,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": null,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 140,
+   "dbp": 86,
+   "hr": 68,
+   "spo2": 98,
+   "temp_c": 36.9,
+   "orthostatic_sbp_drop": 3
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "not_done",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 2,
+   "dix_hallpike": "not_done",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "abnormal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 70
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 38,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_NEURITIS",
+   "icd10": "H81.2",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000041",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 82,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": null,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 2.3,
+   "episodes_count": 9
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": true,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": null,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": null,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": true,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 119,
+   "dbp": 60,
+   "hr": 75,
+   "spo2": 97,
+   "temp_c": 36.5,
+   "orthostatic_sbp_drop": 0
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "positive_atypical",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 147
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "negative",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 38,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "CENTRAL_OTHER",
+   "icd10": "H81.4",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000042",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 62,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": true,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 1.9,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": true,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": null,
+   "unsteadiness": false,
+   "nonspecific": null
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": null,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 125,
+   "dbp": 74,
+   "hr": 54,
+   "spo2": 97,
+   "temp_c": 37.2,
+   "orthostatic_sbp_drop": 1
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "not_done",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 0,
+   "dix_hallpike": "not_done",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.41,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 60
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 64,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_NEURITIS",
+   "icd10": "H81.2",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000043",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 57,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": null,
+   "smoking": false,
+   "migraine_history": null,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 4.5,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": null,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 125,
+   "dbp": 80,
+   "hr": 93,
+   "spo2": 98,
+   "temp_c": 37.1,
+   "orthostatic_sbp_drop": 1
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "abnormal_unilateral",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 3,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "abnormal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.62,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": true,
+   "glucose_mg_dl": 162
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 66,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_NEURITIS",
+   "icd10": "H81.2",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000044",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 56,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": true,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "gt_24h",
+   "symptom_days": 2.6,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": null,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": null,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": null,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": null,
+   "dysphagia": null,
+   "limb_weakness_numbness": true,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 122,
+   "dbp": 70,
+   "hr": 83,
+   "spo2": 97,
+   "temp_c": 36.8,
+   "orthostatic_sbp_drop": 8
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 2,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "abnormal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.7,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 124
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 32,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "CENTRAL_OTHER",
+   "icd10": "H81.4",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000045",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 50,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": true,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": null,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "lt_1min",
+   "symptom_days": 5.2,
+   "episodes_count": 19
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": true,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": true,
+   "unsteadiness": false,
+   "nonspecific": null
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": null,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": null,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 174,
+   "dbp": 104,
+   "hr": 71,
+   "spo2": 98,
+   "temp_c": 36.9,
+   "orthostatic_sbp_drop": -6
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "positive_typical",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 131
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 32,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "BPPV",
+   "icd10": "H81.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000046",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 55,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": null,
+   "diabetes": true,
+   "dyslipidemia": null,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": true,
+   "migraine_history": null,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": null,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 12.2,
+   "episodes_count": 30
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": true,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": true,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": null
+  },
+  "vitals": {
+   "sbp": 105,
+   "dbp": 63,
+   "hr": 84,
+   "spo2": 96,
+   "temp_c": 36.7,
+   "orthostatic_sbp_drop": 3
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 0,
+   "dix_hallpike": "negative",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 1.06,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": true,
+   "glucose_mg_dl": 84
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 36,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_MIGRAINE",
+   "icd10": "G43.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000047",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 22,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": null,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": null,
+   "smoking": null,
+   "migraine_history": true,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": null,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "gradual",
+   "pattern": "episodic",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 554.3,
+   "episodes_count": 10
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": true,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 129,
+   "dbp": 70,
+   "hr": 86,
+   "spo2": 96,
+   "temp_c": 37.1,
+   "orthostatic_sbp_drop": -8
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "not_done",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "not_done",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 121
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 52,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_MIGRAINE",
+   "icd10": "G43.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000048",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 62,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": true,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": null,
+   "migraine_history": false,
+   "prior_similar_episodes": false,
+   "recent_viral_illness": null,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": null
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "lt_1min",
+   "symptom_days": 8.4,
+   "episodes_count": 25
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": true,
+   "lightheaded_presyncope": false,
+   "unsteadiness": null,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": false,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": false,
+   "neck_pain": true,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 147,
+   "dbp": 87,
+   "hr": 64,
+   "spo2": 97,
+   "temp_c": 36.9,
+   "orthostatic_sbp_drop": 3
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "not_done",
+   "skew": "absent",
+   "finger_rub_new_loss": "not_done",
+   "gait_grade": 0,
+   "dix_hallpike": "positive_typical",
+   "supine_roll": "not_done",
+   "focal_neuro_deficit": false,
+   "romberg": "not_done"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 159
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 28,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "BPPV",
+   "icd10": "H81.1",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000049",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 41,
+   "sex": "male"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": true,
+   "atrial_fibrillation": true,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": false,
+   "prior_similar_episodes": null,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": null,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "continuous",
+   "episode_duration": "1h_to_24h",
+   "symptom_days": 2.6,
+   "episodes_count": null
+  },
+  "triggers": {
+   "positional_lying_rolling": false,
+   "standing_up": false,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": true
+  },
+  "descriptors": {
+   "spinning": false,
+   "lightheaded_presyncope": false,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": true,
+   "hearing_loss": null,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": true,
+   "photophobia_phonophobia": false,
+   "severe_sudden_headache": null,
+   "neck_pain": false,
+   "diplopia": false,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": null,
+   "ataxia_limb": false,
+   "syncope": false,
+   "chest_pain_palpitations": false,
+   "anxiety_avoidance": null
+  },
+  "vitals": {
+   "sbp": 154,
+   "dbp": 96,
+   "hr": 58,
+   "spo2": 99,
+   "temp_c": 36.5,
+   "orthostatic_sbp_drop": 8
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "unidirectional_horizontal",
+   "head_impulse": "normal",
+   "skew": "absent",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 1,
+   "dix_hallpike": "not_done",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": true,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": null,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": false,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 103
+  },
+  "imaging": {
+   "ct_head": "normal",
+   "mri_dwi": "negative",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 64,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "CENTRAL_OTHER",
+   "icd10": "H81.4",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ },
+ {
+  "schema_version": "0.1.0",
+  "case_id": "SYN-2026-000050",
+  "provenance": {
+   "source": "synthetic",
+   "site_code": null,
+   "recorder_role": "generator",
+   "synthetic": true,
+   "consent_basis": "not_applicable_synthetic",
+   "deidentified": true,
+   "generator_seed": 2026
+  },
+  "demographics": {
+   "age_years": 28,
+   "sex": "female"
+  },
+  "history": {
+   "hypertension": false,
+   "diabetes": false,
+   "dyslipidemia": false,
+   "atrial_fibrillation": false,
+   "prior_stroke_tia": false,
+   "smoking": false,
+   "migraine_history": true,
+   "prior_similar_episodes": true,
+   "recent_viral_illness": false,
+   "new_medication_or_toxin": false,
+   "head_trauma_recent": false
+  },
+  "timing": {
+   "onset": "sudden",
+   "pattern": "episodic",
+   "episode_duration": "1min_to_1h",
+   "symptom_days": 239.8,
+   "episodes_count": 22
+  },
+  "triggers": {
+   "positional_lying_rolling": true,
+   "standing_up": true,
+   "head_movement": false,
+   "post_exposure": false,
+   "loud_sound_or_pressure": false,
+   "spontaneous": false
+  },
+  "descriptors": {
+   "spinning": null,
+   "lightheaded_presyncope": true,
+   "unsteadiness": false,
+   "nonspecific": false
+  },
+  "associated": {
+   "nausea_vomiting": false,
+   "hearing_loss": false,
+   "tinnitus": false,
+   "aural_fullness": false,
+   "headache": true,
+   "photophobia_phonophobia": true,
+   "severe_sudden_headache": false,
+   "neck_pain": false,
+   "diplopia": null,
+   "dysarthria": false,
+   "dysphagia": false,
+   "limb_weakness_numbness": false,
+   "facial_weakness": false,
+   "ataxia_limb": false,
+   "syncope": null,
+   "chest_pain_palpitations": null,
+   "anxiety_avoidance": false
+  },
+  "vitals": {
+   "sbp": 130,
+   "dbp": 74,
+   "hr": 91,
+   "spo2": 97,
+   "temp_c": 36.5,
+   "orthostatic_sbp_drop": 7
+  },
+  "bedside_exam": {
+   "spontaneous_nystagmus": "absent",
+   "head_impulse": "not_done",
+   "skew": "not_done",
+   "finger_rub_new_loss": "no",
+   "gait_grade": 0,
+   "dix_hallpike": "positive_typical",
+   "supine_roll": "negative",
+   "focal_neuro_deficit": false,
+   "romberg": "normal"
+  },
+  "ancillary_tests": {
+   "vhit_gain_affected": 0.86,
+   "caloric_canal_paresis_pct": null,
+   "audiometry_low_freq_snhl": null,
+   "vemp_abnormal": null,
+   "ecg_abnormal": false,
+   "glucose_mg_dl": 119
+  },
+  "imaging": {
+   "ct_head": "not_done",
+   "mri_dwi": "not_done",
+   "cta_mra": "not_done"
+  },
+  "proms": {
+   "dhi_total": 34,
+   "dhi_physical": null,
+   "dhi_emotional": null,
+   "dhi_functional": null
+  },
+  "outcome": {
+   "final_diagnosis": "VESTIBULAR_MIGRAINE",
+   "icd10": "G43.8",
+   "confirmation": "synthetic_ground_truth",
+   "adjudicated_by": "generator",
+   "follow_up_days": null,
+   "stroke_within_30d": false
+  }
+ }
+]
