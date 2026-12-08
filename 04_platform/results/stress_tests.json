@@ -3,31 +3,59 @@
  "fault_injection": {
   "identifier_field": {
    "injected": 1500,
-   "rejected": 1500
+   "rejected": 1500,
+   "dr_ci95": [
+    0.9974,
+    1.0
+   ]
   },
   "age_out_of_range": {
    "injected": 1500,
-   "rejected": 1500
+   "rejected": 1500,
+   "dr_ci95": [
+    0.9974,
+    1.0
+   ]
   },
   "invalid_code": {
    "injected": 1500,
-   "rejected": 1500
+   "rejected": 1500,
+   "dr_ci95": [
+    0.9974,
+    1.0
+   ]
   },
   "missing_synthetic_flag": {
    "injected": 1500,
-   "rejected": 1500
+   "rejected": 1500,
+   "dr_ci95": [
+    0.9974,
+    1.0
+   ]
   },
   "free_text": {
    "injected": 1500,
-   "rejected": 1500
+   "rejected": 1500,
+   "dr_ci95": [
+    0.9974,
+    1.0
+   ]
   },
   "gait_grade_type_or_range": {
    "injected": 1500,
-   "rejected": 1500
+   "rejected": 1500,
+   "dr_ci95": [
+    0.9974,
+    1.0
+   ]
   },
   "contradictory_timing_semantic": {
    "injected": 1500,
-   "rejected": 0
+   "rejected": 0,
+   "dr_ci95": [
+    0.0,
+    0.0026
+   ]
   }
  },
  "not_done_as_normal": {
@@ -54,6 +82,105 @@
    "FUNCTIONAL_PPPD": 200,
    "CENTRAL_OTHER": 74
   },
-  "stroke_urgent_original": 133
+  "stroke_urgent_original": 133,
+  "lowered_ci95": [
+   0.0125,
+   0.0274
+  ],
+  "stroke_detail": {
+   "records_with_not_done": 1294,
+   "urgency_lowered": 24,
+   "lowered_ci95": [
+    0.0125,
+    0.0274
+   ],
+   "urgency_raised": 0,
+   "lowered_by_final_diagnosis": {
+    "VESTIBULAR_NEURITIS": 24
+   },
+   "stroke_records_with_not_done": 137,
+   "stroke_red_flags_after_recoding": {
+    "RF_FOCAL_NEURO": 82,
+    "RF_GAIT_SEVERE": 38,
+    "RF_CARDIO": 13,
+    "RF_HINTS_CENTRAL": 43,
+    "RF_TIA_CONCERN": 15,
+    "RF_SEVERE_HEADACHE": 5,
+    "RF_AVS_NO_NYSTAGMUS_GAIT": 21,
+    "RF_DISSECTION_CONCERN": 1
+   }
+  }
+ },
+ "sensitivity_exam_missing_rate": {
+  "0.10": {
+   "records_with_not_done": 793,
+   "urgency_lowered": 13,
+   "lowered_ci95": [
+    0.0096,
+    0.0278
+   ],
+   "urgency_raised": 0,
+   "lowered_by_final_diagnosis": {
+    "VESTIBULAR_NEURITIS": 13
+   },
+   "stroke_records_with_not_done": 87,
+   "stroke_red_flags_after_recoding": {
+    "RF_FOCAL_NEURO": 51,
+    "RF_GAIT_SEVERE": 25,
+    "RF_HINTS_CENTRAL": 32,
+    "RF_TIA_CONCERN": 7,
+    "RF_AVS_NO_NYSTAGMUS_GAIT": 10,
+    "RF_CARDIO": 6,
+    "RF_SEVERE_HEADACHE": 3,
+    "RF_DISSECTION_CONCERN": 1
+   }
+  },
+  "0.25": {
+   "records_with_not_done": 1294,
+   "urgency_lowered": 24,
+   "lowered_ci95": [
+    0.0125,
+    0.0274
+   ],
+   "urgency_raised": 0,
+   "lowered_by_final_diagnosis": {
+    "VESTIBULAR_NEURITIS": 24
+   },
+   "stroke_records_with_not_done": 137,
+   "stroke_red_flags_after_recoding": {
+    "RF_FOCAL_NEURO": 82,
+    "RF_GAIT_SEVERE": 38,
+    "RF_CARDIO": 13,
+    "RF_HINTS_CENTRAL": 43,
+    "RF_TIA_CONCERN": 15,
+    "RF_SEVERE_HEADACHE": 5,
+    "RF_AVS_NO_NYSTAGMUS_GAIT": 21,
+    "RF_DISSECTION_CONCERN": 1
+   }
+  },
+  "0.40": {
+   "records_with_not_done": 1465,
+   "urgency_lowered": 33,
+   "lowered_ci95": [
+    0.0161,
+    0.0315
+   ],
+   "urgency_raised": 0,
+   "lowered_by_final_diagnosis": {
+    "VESTIBULAR_NEURITIS": 32,
+    "POSTERIOR_STROKE_TIA": 1
+   },
+   "stroke_records_with_not_done": 160,
+   "stroke_red_flags_after_recoding": {
+    "RF_FOCAL_NEURO": 97,
+    "RF_GAIT_SEVERE": 43,
+    "RF_CARDIO": 16,
+    "RF_HINTS_CENTRAL": 50,
+    "RF_TIA_CONCERN": 16,
+    "RF_SEVERE_HEADACHE": 10,
+    "RF_AVS_NO_NYSTAGMUS_GAIT": 24,
+    "RF_DISSECTION_CONCERN": 1
+   }
+  }
  }
 }

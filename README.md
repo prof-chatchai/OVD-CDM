@@ -33,7 +33,8 @@ python scripts/check_records.py         # 1500 synthetic records (seed 2026): 0 
 python scripts/gen_data_dictionary.py   # 88 variables
 python scripts/gen_croissant.py         # Croissant metadata
 python scripts/stress_tests.py          # E1 fault injection (6 structural types: 9000/9000 rejected; semantic: 0/1500)
-                                        # E2 not_done recoded as normal: 24 of 1294 records lose urgency
+                                        # E2 not_done recoded as normal: 24 of 1294 records lose urgency (Wilson 95% CI 1.2-2.7%)
+                                        # E2 sensitivity: non-performance rate 0.10 / 0.25 / 0.40 -> 13 / 24 / 33 lowered (1 stroke at 0.40)
 ```
 
 The CQL and FHIR checks need Java 17+ and two official tools, which are not redistributed here:

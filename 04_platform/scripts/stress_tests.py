@@ -41,6 +41,46 @@ def faults(rec: dict, rng: random.Random) -> dict[str, dict]:
     return out
 
 
+def wilson(k: int, n: int, z: float = 1.959964) -> list[float]:
+    """Wilson score 95% interval for a proportion k/n."""
+    if n == 0:
+        return [0.0, 0.0]
+    p = k / n
+    d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d
+    h = z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / d
+    return [round(max(0.0, c - h), 4), round(min(1.0, c + h), 4)]
+
+
+def recode_effect(recs: list[dict], eng: TriageTiTrATEEngine) -> dict:
+    """Run the guideline rules on each record and on a copy with every not_done examination set to normal."""
+    n_nd, lowered, raised = 0, Counter(), 0
+    stroke_nd, stroke_reasons = 0, Counter()
+    for rec in recs:
+        ex = rec.get("bedside_exam") or {}
+        if not any(v == "not_done" for v in ex.values()):
+            continue
+        n_nd += 1
+        alt = copy.deepcopy(rec)
+        for k, v in alt["bedside_exam"].items():
+            if v == "not_done" and k in NORMAL:
+                alt["bedside_exam"][k] = NORMAL[k]
+        assert not validate(alt)
+        a, b = eng.assess(Case(rec)), eng.assess(Case(alt))
+        if b.level < a.level:
+            lowered[rec["outcome"]["final_diagnosis"]] += 1
+        elif b.level > a.level:
+            raised += 1
+        if rec["outcome"]["final_diagnosis"] == "POSTERIOR_STROKE_TIA":
+            stroke_nd += 1
+            for code in (b.red_flags if hasattr(b, "red_flags") else []):
+                stroke_reasons[code] += 1
+    tot = sum(lowered.values())
+    return {"records_with_not_done": n_nd, "urgency_lowered": tot, "lowered_ci95": wilson(tot, n_nd),
+            "urgency_raised": raised, "lowered_by_final_diagnosis": dict(lowered),
+            "stroke_records_with_not_done": stroke_nd, "stroke_red_flags_after_recoding": dict(stroke_reasons)}
+
+
 def main() -> int:
     recs = SyntheticCaseGenerator(seed=2026).generate(1500)
     rng = random.Random(7)
@@ -78,7 +118,14 @@ def main() -> int:
           "lowered_by_final_diagnosis": dict(by_dx), "final_diagnosis_totals": dict(dx_total),
           "stroke_urgent_original": sum(1 for r in recs if r["outcome"]["final_diagnosis"] == "POSTERIOR_STROKE_TIA"
                                         and eng.assess(Case(r)).level.name == "URGENT")}
-    out = {"seed": 2026, "fault_injection": f1, "not_done_as_normal": f2}
+    for k, v in f1.items():
+        v["dr_ci95"] = wilson(v["rejected"], v["injected"])
+    f2["lowered_ci95"] = wilson(lowered, with_not_done)
+    f2["stroke_detail"] = recode_effect(recs, eng)
+    sens = {}
+    for rate in (0.10, 0.25, 0.40):
+        sens[f"{rate:.2f}"] = recode_effect(SyntheticCaseGenerator(seed=2026, exam_missing_rate=rate).generate(1500), eng)
+    out = {"seed": 2026, "fault_injection": f1, "not_done_as_normal": f2, "sensitivity_exam_missing_rate": sens}
     (ROOT / "results" / "stress_tests.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print(json.dumps(out, indent=1))
     return 0
