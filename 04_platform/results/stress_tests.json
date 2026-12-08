@@ -1,0 +1,59 @@
+{
+ "seed": 2026,
+ "fault_injection": {
+  "identifier_field": {
+   "injected": 1500,
+   "rejected": 1500
+  },
+  "age_out_of_range": {
+   "injected": 1500,
+   "rejected": 1500
+  },
+  "invalid_code": {
+   "injected": 1500,
+   "rejected": 1500
+  },
+  "missing_synthetic_flag": {
+   "injected": 1500,
+   "rejected": 1500
+  },
+  "free_text": {
+   "injected": 1500,
+   "rejected": 1500
+  },
+  "gait_grade_type_or_range": {
+   "injected": 1500,
+   "rejected": 1500
+  },
+  "contradictory_timing_semantic": {
+   "injected": 1500,
+   "rejected": 0
+  }
+ },
+ "not_done_as_normal": {
+  "records": 1500,
+  "records_with_not_done": 1294,
+  "urgency_lowered": 24,
+  "urgency_raised": 0,
+  "transitions": {
+   "URGENT->NON_URGENT": 24
+  },
+  "lowered_by_syndrome": {
+   "S_AVS": 24
+  },
+  "lowered_by_final_diagnosis": {
+   "VESTIBULAR_NEURITIS": 24
+  },
+  "final_diagnosis_totals": {
+   "BPPV": 348,
+   "POSTERIOR_STROKE_TIA": 161,
+   "VESTIBULAR_MIGRAINE": 205,
+   "MENIERE": 116,
+   "VESTIBULAR_NEURITIS": 177,
+   "ORTHOSTATIC_CARDIO": 219,
+   "FUNCTIONAL_PPPD": 200,
+   "CENTRAL_OTHER": 74
+  },
+  "stroke_urgent_original": 133
+ }
+}

@@ -28,10 +28,12 @@ Python 3.11+.
 ```bash
 cd 04_platform
 pip install -e .[test]
-pytest -q                               # 7 tests
+pytest -q                               # 8 tests
 python scripts/check_records.py         # 1500 synthetic records (seed 2026): 0 schema-invalid; L2 1273, L1 227
 python scripts/gen_data_dictionary.py   # 88 variables
 python scripts/gen_croissant.py         # Croissant metadata
+python scripts/stress_tests.py          # E1 fault injection (6 structural types: 9000/9000 rejected; semantic: 0/1500)
+                                        # E2 not_done recoded as normal: 24 of 1294 records lose urgency
 ```
 
 The CQL and FHIR checks need Java 17+ and two official tools, which are not redistributed here:

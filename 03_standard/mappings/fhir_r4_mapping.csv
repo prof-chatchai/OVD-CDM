@@ -14,7 +14,7 @@ vitals,spo2,Observation,valueQuantity,LOINC 59408-5,verify,
 vitals,temp_c,Observation,valueQuantity,LOINC 8310-5,verify,
 bedside_exam,*,Observation,category=exam; code=ovd-exam-*,local CodeSystem ovd,local,HINTS/finger rub/gait grade have no stable international codes
 ancillary_tests,*,Observation / DiagnosticReport,valueQuantity / valueBoolean,LOINC where exists,pending HITL2,
-imaging,*,ImagingStudy + DiagnosticReport,conclusionCode,local CodeSystem ovd,local,
+imaging,*,DiagnosticReport (result) + Observation; ImagingStudy only as optional reference,conclusionCode,local CodeSystem ovd,local,
 proms,dhi_*,QuestionnaireResponse,item[].answer,local Questionnaire ovd-dhi,local,DHI licence/permission to check for Thai version
 outcome,final_diagnosis,Condition,code + category=encounter-diagnosis + verificationStatus,ICD-10 (+ local ovd-label),standard (ICD-10),
 outcome,confirmation,Condition,evidence.detail / verificationStatus,local,local,
