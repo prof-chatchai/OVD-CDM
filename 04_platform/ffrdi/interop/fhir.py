@@ -32,10 +32,40 @@ def _value(v) -> dict:
     return {"valueCodeableConcept": {"coding": [{"system": OVD_CS, "code": str(v)}]}}
 
 
+DAR = "http://terminology.hl7.org/CodeSystem/data-absent-reason"
+
+
+def _component(block: str, k: str, v) -> dict:
+    """'not_done' and an unrecorded examination use the standard FHIR dataAbsentReason codes, not local values."""
+    code = {"code": {"coding": [{"system": OVD_CS, "code": f"{block}.{k}"}]}}
+    if v is None or v == "not_done":
+        return {**code, "dataAbsentReason": {"coding": [{"system": DAR, "code": "unknown" if v is None else "not-performed"}]}}
+    return {**code, **_value(v)}
+
+
 def _components(record: dict) -> list[dict]:
-    return [{"code": {"coding": [{"system": OVD_CS, "code": f"{block}.{k}"}]}, **_value(v)}
+    return [_component(block, k, v)
             for block in ("timing", "triggers", "associated", "bedside_exam")
-            for k, v in (record.get(block) or {}).items() if v is not None]
+            for k, v in (record.get(block) or {}).items() if v is not None or block == "bedside_exam"]
+
+
+def exam_from_bundle(bundle: dict) -> dict:
+    """Read the bedside examination block back from an exported bundle (round-trip check)."""
+    obs = next(e["resource"] for e in bundle["entry"] if e["resource"]["resourceType"] == "Observation")
+    out = {}
+    for c in obs["component"]:
+        block, k = c["code"]["coding"][0]["code"].split(".")
+        if block != "bedside_exam":
+            continue
+        if "dataAbsentReason" in c:
+            out[k] = "not_done" if c["dataAbsentReason"]["coding"][0]["code"] == "not-performed" else None
+        elif "valueQuantity" in c:
+            out[k] = c["valueQuantity"]["value"]
+        elif "valueBoolean" in c:
+            out[k] = c["valueBoolean"]
+        else:
+            out[k] = c["valueCodeableConcept"]["coding"][0]["code"]
+    return out
 
 
 def _risk(c: Case, assessment: dict, ref: dict) -> dict:

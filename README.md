@@ -2,7 +2,7 @@
 
 An open common data model for adult dizziness that keeps **timing, triggers and the targeted bedside examination** as separate, testable fields, with a conformance-tested reference implementation.
 
-This repository holds the artefacts and scripts behind the manuscript *"OVD-CDM: an open common data model for adult dizziness that records timing, triggers and targeted bedside examination, with a conformance-tested reference implementation"* (submitted to the Journal of Biomedical Informatics).
+This repository holds the artefacts and scripts behind the manuscript *"OVD-CDM: an open common data model for adult dizziness that records timing, triggers and targeted bedside examination, with a conformance-tested reference implementation"* (in preparation for the Journal of Biomedical Informatics).
 
 > **All records here are synthetic.** No patient data are included. The checks establish technical conformance only; the clinical completeness of the variable set has not been validated.
 
@@ -28,11 +28,13 @@ Python 3.11+.
 ```bash
 cd 04_platform
 pip install -e .[test]
-pytest -q                               # 8 tests
+pytest -q                               # 10 tests
 python scripts/check_records.py         # 1500 synthetic records (seed 2026): 0 schema-invalid; L2 1273, L1 227
 python scripts/gen_data_dictionary.py   # 88 variables
 python scripts/gen_croissant.py         # Croissant metadata
 python scripts/stress_tests.py          # E1 fault injection (6 structural types: 9000/9000 rejected; semantic: 0/1500)
+python scripts/representation_tests.py  # plausibility layer, E1b block swaps, E2 30-seed three arms, E2b round trip (~2 min)
+python scripts/fhir_baseline.py         # E1c faults in plain FHIR R4 (needs JAVA + FHIR_VALIDATOR_JAR; ~9 min)
                                         # E2 not_done recoded as normal: 24 of 1294 records lose urgency (Wilson 95% CI 1.2-2.7%)
                                         # E2 sensitivity: non-performance rate 0.10 / 0.25 / 0.40 -> 13 / 24 / 33 lowered (1 stroke at 0.40)
 ```

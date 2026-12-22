@@ -363,11 +363,11 @@
         }
        ]
       },
-      "valueCodeableConcept": {
+      "dataAbsentReason": {
        "coding": [
         {
-         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
-         "code": "not_done"
+         "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+         "code": "not-performed"
         }
        ]
       }
@@ -430,11 +430,11 @@
         }
        ]
       },
-      "valueCodeableConcept": {
+      "dataAbsentReason": {
        "coding": [
         {
-         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
-         "code": "not_done"
+         "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+         "code": "not-performed"
         }
        ]
       }
@@ -448,11 +448,11 @@
         }
        ]
       },
-      "valueCodeableConcept": {
+      "dataAbsentReason": {
        "coding": [
         {
-         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
-         "code": "not_done"
+         "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+         "code": "not-performed"
         }
        ]
       }
@@ -477,11 +477,11 @@
         }
        ]
       },
-      "valueCodeableConcept": {
+      "dataAbsentReason": {
        "coding": [
         {
-         "system": "https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd",
-         "code": "not_done"
+         "system": "http://terminology.hl7.org/CodeSystem/data-absent-reason",
+         "code": "not-performed"
         }
        ]
       }

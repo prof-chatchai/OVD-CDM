@@ -1,0 +1,46 @@
+{
+ "validator": "FHIR Validation tool Version 7.0.8 (Git# f4943db72968). Built 2026-11-26T20:33:11.263Z (25 days old)",
+ "records": 20,
+ "terminology_server": "off",
+ "rejected": {
+  "clean": [
+   0,
+   20
+  ],
+  "identifier_field": [
+   0,
+   20
+  ],
+  "age_out_of_range": [
+   0,
+   20
+  ],
+  "invalid_code": [
+   20,
+   20
+  ],
+  "missing_synthetic_flag": [
+   0,
+   20
+  ],
+  "free_text": [
+   0,
+   20
+  ],
+  "gait_grade_type_or_range": [
+   0,
+   20
+  ],
+  "contradictory_timing": [
+   0,
+   20
+  ],
+  "targeted_exam_absent": [
+   0,
+   20
+  ]
+ },
+ "example_error": {
+  "invalid_code": "Unknown code 'positive' in the CodeSystem 'https://github.com/prof-chatchai/OVD-CDM/CodeSystem/ovd' version '0"
+ }
+}
